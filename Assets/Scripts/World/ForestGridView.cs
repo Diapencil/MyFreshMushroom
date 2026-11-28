@@ -20,7 +20,7 @@ namespace MyFreshMushroom
             public ForestAreaData definition;
             public Vector2 centre;
             public Vector2 size;
-            public Color color;
+            public Vector2 panelOffset;
             public GameObject initialAppearancePrefab;
             [NonSerialized] public Transform appearanceRoot;
             [NonSerialized] public GameObject appliedPrefab;
@@ -137,16 +137,11 @@ namespace MyFreshMushroom
                 area.appearanceRoot = new GameObject(area.definition.DisplayName).transform;
                 area.appearanceRoot.SetParent(ground, false);
                 area.appearanceRoot.localPosition = area.centre;
-                var marker = new GameObject("Area Ground", typeof(SpriteRenderer));
-                marker.transform.SetParent(area.appearanceRoot, false);
-                marker.transform.localScale = new Vector3(area.size.x / groundSprite.bounds.size.x,
-                    area.size.y / groundSprite.bounds.size.y, 1);
-                var renderer = marker.GetComponent<SpriteRenderer>();
-                renderer.sprite = groundSprite;
-                renderer.color = area.color;
-                renderer.sortingOrder = -9999;
                 var bounds = MapBounds;
-                bounds.Encapsulate(renderer.bounds);
+                Vector2 halfSize = area.size * 0.5f;
+                for (int x = -1; x <= 1; x += 2)
+                for (int y = -1; y <= 1; y += 2)
+                    bounds.Encapsulate(area.appearanceRoot.TransformPoint(new Vector2(x * halfSize.x, y * halfSize.y)));
                 MapBounds = bounds;
             }
             foreach (var state in states)
@@ -333,6 +328,13 @@ namespace MyFreshMushroom
             foreach (var area in areas)
                 if (area.definition == definition && area.appearanceRoot != null) return area;
             return null;
+        }
+
+        internal bool TryGetPanelAnchor(ForestAreaData definition, out Vector2 localAnchor)
+        {
+            var placement = FindPlacement(definition);
+            localAnchor = placement != null ? placement.centre + placement.panelOffset : default;
+            return placement != null;
         }
 
         public ForestAreaData FindAreaAt(Vector2 worldPosition)

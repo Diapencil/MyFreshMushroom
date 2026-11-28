@@ -14,8 +14,12 @@ MonoBehaviour:
   m_EditorClassIdentifier: MyFreshMushroom.Runtime::MyFreshMushroom.FacilityData
   id: shiitake-log
   displayName: "\uD45C\uACE0 \uD1B5\uB098\uBB34 \uC7AC\uBC30\uB300"
+  description: "\uD45C\uACE0\uBC84\uC12F\uC744 \uC7AC\uBC30\uD560 \uC218 \uC788\uB294
+    \uD1B5\uB098\uBB34. \uAE30\uC6B8\uC5EC \uC138\uC6CC \uB193\uC740 \uD1B5\uB098\uBB34\uC5D0
+    \uC885\uADE0\uC744 \uC2EC\uC73C\uBA74 \uADF8\uACF3\uC5D0\uC11C \uD45C\uACE0\uBC84\uC12F\uC774
+    \uC790\uB780\uB2E4."
   kind: 0
   footprint: {x: 3, y: 2}
   supportedMushroom: {fileID: 11400000, guid: fe429714500746a7bdb3a66f1537d784, type: 2}
   sprite: {fileID: 21300000, guid: 8be4e8e629b6da44a8f58ef0bdcf237a, type: 3}
-  constructionCost: 3
+  constructionCost: 30

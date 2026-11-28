@@ -27,6 +27,84 @@ namespace MyFreshMushroom.Tests
         }
 
         [UnityTest]
+        public IEnumerator ForestAreaPanelSelectsTheAreaAndTracksRestorationAndCooldown()
+        {
+            yield return SceneManager.LoadSceneAsync(GameManager.MainScene, LoadSceneMode.Single);
+            yield return null;
+
+            var session = Object.FindFirstObjectByType<GameManager>();
+            var forest = Object.FindFirstObjectByType<ForestGridView>();
+            var worldInput = Object.FindFirstObjectByType<WorldInteractionController>();
+            var layer = Object.FindFirstObjectByType<ForestAreaPanelLayer>();
+            var area = session.ForestAreas["stump-forest"];
+            Assert.That(layer.GetComponentsInChildren<ForestAreaPanel>(true).Length, Is.EqualTo(2));
+            var areaRoot = forest.transform.Find("Ground/" + area.Definition.DisplayName);
+            Assert.That(areaRoot.Find("Area Ground"), Is.Null);
+            var panel = layer.GetComponentsInChildren<ForestAreaPanel>(true)
+                .Single(item => item.transform.Find("Card/Area Name").GetComponent<Text>().text == area.Definition.DisplayName);
+            var label = panel.transform.Find("Card/Status").GetComponent<Text>();
+            var icon = panel.transform.Find("Card/Status Icon").GetComponent<Image>();
+            Assert.That(label.text, Is.EqualTo("복원 필요"));
+            Assert.That(icon.sprite.name, Is.EqualTo("Lock"));
+
+            var camera = Camera.main;
+            camera.transform.position = new Vector3(areaRoot.position.x, areaRoot.position.y, camera.transform.position.z);
+            camera.orthographicSize = 2f;
+            yield return null;
+            Assert.That(panel.transform.localScale.x, Is.EqualTo(1.24f).Within(0.001f));
+            camera.orthographicSize = 16f;
+            yield return null;
+            Assert.That(panel.transform.localScale.x, Is.EqualTo(0.72f).Within(0.001f));
+            camera.orthographicSize = 8f;
+            yield return null;
+            Assert.That(panel.transform.localScale.x, Is.EqualTo(1f).Within(0.001f));
+
+            Canvas.ForceUpdateCanvases();
+            var button = panel.GetComponentInChildren<Button>();
+            var normalColor = button.colors.normalColor;
+            Assert.That(worldInput.TrySelectAtScreenPosition(camera.WorldToScreenPoint(areaRoot.position)), Is.True);
+            Assert.That(worldInput.SelectedArea, Is.SameAs(area));
+            Assert.That(button.colors.normalColor, Is.EqualTo(button.colors.highlightedColor));
+            forest.Selection.Select(forest.Facilities[0].State);
+            Assert.That(button.colors.normalColor, Is.EqualTo(normalColor));
+
+            var card = (RectTransform)button.transform;
+            var click = new PointerEventData(EventSystem.current)
+            {
+                position = RectTransformUtility.WorldToScreenPoint(null, card.TransformPoint(card.rect.center)),
+                button = PointerEventData.InputButton.Left
+            };
+            var hits = new List<RaycastResult>();
+            EventSystem.current.RaycastAll(click, hits);
+            Assert.That(hits[0].gameObject, Is.SameAs(button.gameObject));
+            Assert.That(ExecuteEvents.Execute(hits[0].gameObject, click, ExecuteEvents.pointerClickHandler), Is.True);
+            Assert.That(worldInput.SelectedArea, Is.SameAs(area));
+            Assert.That(forest.Selection.Selected, Is.Null);
+            Assert.That(button.colors.normalColor, Is.EqualTo(button.colors.highlightedColor));
+
+            Assert.That(session.Restoration.TryGetCosts(area, 0, out var costs), Is.True);
+            foreach (var cost in costs)
+                session.Inventory.TryAdd(cost.Key, ResourceKind.Mushroom, cost.Value);
+            Assert.That(session.Restoration.TryRestore(area, 0), Is.True);
+            float deadline = Time.realtimeSinceStartup + 3f;
+            while (forest.IsPresentingRestoration && Time.realtimeSinceStartup < deadline) yield return null;
+            Assert.That(label.text, Is.EqualTo("탐험 가능"));
+            Assert.That(icon.sprite.name, Is.EqualTo("Leaf"));
+
+            var exploration = Object.FindFirstObjectByType<ExplorationManager>();
+            exploration.Enter();
+            Assert.That(session.Exploration.IsExploring, Is.True);
+            Assert.That(layer.GetComponent<CanvasGroup>().alpha, Is.Zero);
+            session.Exploration.RequestLeave();
+            exploration.ConfirmReturn();
+            Assert.That(layer.GetComponent<CanvasGroup>().alpha, Is.EqualTo(1f));
+            Assert.That(icon.sprite.name, Is.EqualTo("Clock"));
+            Assert.That(label.text, Does.StartWith("재탐험 "));
+            session.Exploration.Tick(area.Definition.ExplorationCooldownSeconds);
+            Assert.That(label.text, Is.EqualTo("탐험 가능"));
+        }
+
+        [UnityTest]
         public IEnumerator FacilitiesCanBeBuiltMovedFlippedAndDemolishedThroughTheActionMenu()
         {
             yield return SceneManager.LoadSceneAsync(GameManager.MainScene, LoadSceneMode.Single);
@@ -48,20 +126,57 @@ namespace MyFreshMushroom.Tests
                 forest.transform.TransformPoint(forest.Grid.CellCenterToWorld(cell)));
 
             GameObject.Find("Build").GetComponent<Button>().onClick.Invoke();
-            var buildOption = GameObject.Find("Confirm Action").GetComponent<Button>();
+            var buildPanel = Object.FindFirstObjectByType<FacilityBuildPanel>();
+            Assert.That(buildPanel, Is.Not.Null);
+            Assert.That(buildPanel.GetComponentsInChildren<PopupListCard>().Length, Is.EqualTo(1));
+            Assert.That(buildPanel.transform.Find("Facility Selection Prompt").gameObject.activeInHierarchy, Is.True);
+            Assert.That(GameObject.Find("Build Selected Facility"), Is.Null);
+            buildPanel.GetComponentInChildren<PopupListCard>().Button.onClick.Invoke();
+            var buildOption = GameObject.Find("Build Selected Facility").GetComponent<Button>();
             Assert.That(buildOption.IsInteractable(), Is.False);
-            Assert.That(GameObject.Find("Show Hint"), Is.Null, "The second build option requires discovery.");
+            Assert.That(buildOption.image.overrideSprite, Is.Not.EqualTo(buildOption.image.sprite));
+            var costCard = buildPanel.GetComponentInChildren<PopupResourceAmount>();
+            var costText = costCard.transform.Find("Resource Amount").GetComponent<Text>();
+            Assert.That(costText.text, Is.EqualTo($"<color=#B66B46>0</color> / {definition.ConstructionCost}"));
+            var buildWarning = buildPanel.transform.Find("Facility Details/Build Warning").GetComponent<Text>();
+            Assert.That(buildWarning.text, Is.EqualTo("버섯이 부족합니다."));
+            Assert.That(buildWarning.color, Is.EqualTo(costCard.InsufficientColor));
+
+            var secondDefinition = session.BuildableFacilities.First(option => option != definition);
+            Assert.That(session.Progress.TryDiscover(secondDefinition.SupportedMushroom.Id), Is.True);
+            var cards = buildPanel.GetComponentsInChildren<PopupListCard>();
+            Assert.That(cards.Length, Is.EqualTo(2));
+            cards[1].Button.onClick.Invoke();
+            var facilityName = buildPanel.transform.Find("Facility Details/Detail Scroll Area/Detail Content/Facility Header/Facility Text/Facility Name").GetComponent<Text>();
+            Assert.That(facilityName.text, Is.EqualTo(secondDefinition.DisplayName));
+            cards[0].Button.onClick.Invoke();
+            Assert.That(facilityName.text, Is.EqualTo(definition.DisplayName));
+
             session.Inventory.TryAdd(mushroomId, ResourceKind.Mushroom, definition.ConstructionCost);
             Assert.That(buildOption.IsInteractable(), Is.True);
+            Assert.That(buildOption.image.overrideSprite, Is.EqualTo(buildOption.image.sprite));
+            Assert.That(buildWarning.text, Is.Empty);
+            Assert.That(costText.text, Is.EqualTo($"{definition.ConstructionCost} / {definition.ConstructionCost}"));
             buildOption.onClick.Invoke();
             Canvas.ForceUpdateCanvases();
             Assert.That(input.IsPlacingFacility, Is.True);
-            Assert.That(forest.transform.Find("Ground Tiles"), Is.Null);
+            var groundTiles = forest.transform.Find("Ground Tiles");
+            Assert.That(groundTiles, Is.Not.Null);
+            Assert.That(groundTiles.gameObject.activeSelf, Is.True);
+            Assert.That(groundTiles.childCount, Is.EqualTo(forest.TileCount));
+            GameObject.Find("Cancel Placement").GetComponent<Button>().onClick.Invoke();
+            Assert.That(input.IsPlacingFacility, Is.False);
+            Assert.That(groundTiles.gameObject.activeSelf, Is.False);
+            input.BeginConstruction(definition);
+            Canvas.ForceUpdateCanvases();
+            Assert.That(groundTiles.gameObject.activeSelf, Is.True);
             Assert.That(input.TrySelectAtScreenPosition(ScreenPoint(occupiedCell)), Is.False);
+            Assert.That(groundTiles.gameObject.activeSelf, Is.True);
             Assert.That(session.TryBuildFacility(definition, new Vector2Int(7, 7), false, out _), Is.False);
             Assert.That(session.Inventory.State.GetAmounts(mushroomId).Mushrooms, Is.EqualTo(definition.ConstructionCost));
             Assert.That(input.TrySelectAtScreenPosition(ScreenPoint(buildCell)), Is.True);
             Assert.That(input.IsPlacingFacility, Is.False);
+            Assert.That(groundTiles.gameObject.activeSelf, Is.False);
             Assert.That(forest.Facilities.Count, Is.EqualTo(originalCount + 1));
             Assert.That(session.Inventory.State.GetAmounts(mushroomId).Mushrooms, Is.Zero);
 
@@ -80,8 +195,7 @@ namespace MyFreshMushroom.Tests
                 forest.Grid.GridToWorld((Vector2)moveCell + (Vector2)facility.Footprint * 0.5f)));
             GameObject.Find("Move Facility").GetComponent<Button>().onClick.Invoke();
             var preview = forest.transform.Find("Facility Placement Preview");
-            var groundTiles = forest.transform.Find("Ground Tiles");
-            Assert.That(groundTiles, Is.Not.Null);
+            Assert.That(forest.transform.Find("Ground Tiles"), Is.SameAs(groundTiles));
             Assert.That(groundTiles.gameObject.activeSelf, Is.True);
             Assert.That(groundTiles.childCount, Is.EqualTo(forest.TileCount));
             var gridRenderer = groundTiles.GetChild(0).GetComponent<SpriteRenderer>();
@@ -133,6 +247,70 @@ namespace MyFreshMushroom.Tests
             Assert.That(session.Inventory.State.GetAmounts(mushroomId).Mushrooms, Is.Zero);
             session.Inventory.TryAdd(mushroomId, ResourceKind.Mushroom, definition.ConstructionCost);
             Assert.That(session.CanPlaceFacility(definition, moveCell, true), Is.True);
+        }
+
+        [UnityTest]
+        public IEnumerator BuildDetailsWrapCostsAndScrollIndependentlyOfConstructionControls()
+        {
+            yield return SceneManager.LoadSceneAsync(GameManager.MainScene, LoadSceneMode.Single);
+            yield return null;
+
+            var session = Object.FindFirstObjectByType<GameManager>();
+            var definition = session.BuildableFacilities.First(option => option.SupportedMushroom == session.StartingMushroom);
+            var second = session.BuildableFacilities.First(option => option != definition);
+            Assert.That(session.Progress.TryDiscover(second.SupportedMushroom.Id), Is.True);
+            GameObject.Find("Build").GetComponent<Button>().onClick.Invoke();
+            var panel = Object.FindFirstObjectByType<FacilityBuildPanel>();
+            var cards = panel.GetComponentsInChildren<PopupListCard>();
+            cards[0].Button.onClick.Invoke();
+            yield return null;
+
+            var details = panel.transform.Find("Facility Details");
+            var scroll = details.Find("Detail Scroll Area").GetComponent<ScrollRect>();
+            var listScroll = panel.transform.Find("Facility List").GetComponent<ScrollRect>();
+            Assert.That(scroll.verticalScrollbar.gameObject.activeSelf, Is.False);
+            Assert.That(listScroll.verticalScrollbar.gameObject.activeSelf, Is.False);
+            var preview = scroll.content.Find("Facility Header/Preview Area");
+            var information = scroll.content.Find("Facility Header/Facility Text");
+            var footprint = information.Find("Facility Footprint");
+            Assert.That(footprint.GetSiblingIndex(), Is.EqualTo(information.Find("Facility Name").GetSiblingIndex() + 1));
+            Assert.That(footprint.GetComponent<Text>().text,
+                Does.EndWith($"{definition.Footprint.x} × {definition.Footprint.y}"));
+            Assert.That(information.Find("Description").GetSiblingIndex(), Is.EqualTo(footprint.GetSiblingIndex() + 1));
+
+            var grid = scroll.content.Find("Cost Grid").GetComponent<GridLayoutGroup>();
+            var costCard = grid.GetComponentInChildren<PopupResourceAmount>();
+            costCard.OnPointerEnter(new PointerEventData(EventSystem.current));
+            var tooltip = details.Find("Cost Tooltip");
+            Assert.That(tooltip.gameObject.activeSelf, Is.True);
+            Assert.That(tooltip.GetComponentInChildren<Text>().text, Is.EqualTo(definition.SupportedMushroom.DisplayName));
+            costCard.OnPointerExit(new PointerEventData(EventSystem.current));
+            Assert.That(tooltip.gameObject.activeSelf, Is.False);
+
+            for (int i = 0; i < 3; i++)
+                Object.Instantiate(costCard, grid.transform);
+            for (int i = 0; i < 6; i++)
+                Object.Instantiate(cards[0], listScroll.content);
+            var description = scroll.content.Find("Facility Header/Facility Text/Description").GetComponent<Text>();
+            description.text = string.Join(" ", Enumerable.Repeat("긴 시설 설명입니다.", 50));
+            var build = details.Find("Build Selected Facility");
+            var initialButtonPosition = build.position;
+            Canvas.ForceUpdateCanvases();
+            yield return null;
+            yield return null;
+
+            Assert.That(description.rectTransform.rect.height, Is.GreaterThan(preview.GetComponent<RectTransform>().rect.height));
+            Assert.That(grid.transform.GetChild(0).localPosition.y, Is.EqualTo(grid.transform.GetChild(2).localPosition.y));
+            Assert.That(grid.transform.GetChild(3).localPosition.y, Is.LessThan(grid.transform.GetChild(0).localPosition.y));
+            Assert.That(scroll.verticalScrollbar.gameObject.activeSelf, Is.True);
+            Assert.That(listScroll.verticalScrollbar.gameObject.activeSelf, Is.True);
+            scroll.verticalNormalizedPosition = 0;
+            Assert.That(listScroll.verticalNormalizedPosition, Is.EqualTo(1).Within(0.01f));
+            Assert.That(build.position, Is.EqualTo(initialButtonPosition));
+
+            cards[1].Button.onClick.Invoke();
+            yield return null;
+            Assert.That(scroll.verticalNormalizedPosition, Is.EqualTo(1).Within(0.01f));
         }
 
         private static void AssertVisibleButtonLabel(string buttonName, string expectedText)
@@ -307,41 +485,59 @@ namespace MyFreshMushroom.Tests
             var tabBounds = RectTransformUtility.CalculateRelativeRectTransformBounds(panel.Content, tabs);
             var bodyBounds = RectTransformUtility.CalculateRelativeRectTransformBounds(panel.Content, body);
             Assert.That(tabBounds.min.y, Is.GreaterThanOrEqualTo(bodyBounds.max.y - 0.01f));
+            Assert.That(tabBounds.min.x, Is.EqualTo(bodyBounds.min.x).Within(0.01f));
+            var bodyImage = body.GetComponent<Image>();
+            var joinedBodySprite = bodyImage.overrideSprite;
+            Assert.That(joinedBodySprite, Is.Not.EqualTo(bodyImage.sprite));
 
             var increase = body.Find("Increase").GetComponent<Button>();
             var decrease = body.Find("Decrease").GetComponent<Button>();
             var produce = body.Find("Produce").GetComponent<Button>();
-            var cost = body.Find("Recipe Totals/Mushroom Cost").GetComponent<Text>();
-            var output = body.Find("Recipe Totals/Spawn Output").GetComponent<Text>();
+            var cost = body.Find("Recipe Totals/Mushroom Input/Mushroom Cost").GetComponent<Text>();
+            var output = body.Find("Recipe Totals/Spawn Output Group/Spawn Output").GetComponent<Text>();
             var quantity = body.Find("Batch Count").GetComponent<Text>();
             var remaining = body.Find("Owned Mushrooms").GetComponent<Text>();
             var title = body.Find("Details").GetComponent<Text>();
+            var feedback = body.Find("Feedback").GetComponent<Text>();
+            var feedbackPosition = feedback.rectTransform.anchoredPosition;
+            var firstTab = tabs.GetComponentsInChildren<Button>().Single(button => !button.interactable);
+            Assert.That(firstTab.image.overrideSprite, Is.Not.EqualTo(firstTab.image.sprite));
             Assert.That(increase.interactable, Is.True);
             increase.onClick.Invoke();
-            Assert.That(cost.text, Does.EndWith($"{twoBatches}개"));
-            Assert.That(output.text, Does.EndWith($"{2 * first.SpawnOutput}개"));
-            Assert.That(remaining.text, Does.EndWith($"{twoBatches}개"));
+            Assert.That(cost.text, Is.EqualTo(first.Mushroom.Icon == null ? $"버섯 {twoBatches}개" : $"{twoBatches}"));
+            int twoBatchOutput = 2 * first.SpawnOutput;
+            Assert.That(output.text, Is.EqualTo(first.Mushroom.SpawnIcon == null ? $"종균 {twoBatchOutput}개" : $"{twoBatchOutput}"));
+            Assert.That(remaining.text, Is.EqualTo($"보유 버섯: <b>{twoBatches}개</b>"));
             Assert.That(increase.interactable, Is.False);
             increase.onClick.Invoke();
             Assert.That(quantity.text, Is.EqualTo("2회"));
 
             var secondTab = tabs.GetComponentsInChildren<Button>().Single(button => button.interactable);
             secondTab.onClick.Invoke();
+            Assert.That(bodyImage.overrideSprite, Is.SameAs(joinedBodySprite));
+            Assert.That(firstTab.image.overrideSprite, Is.EqualTo(firstTab.image.sprite));
+            Assert.That(secondTab.image.overrideSprite, Is.Not.EqualTo(secondTab.image.sprite));
             Assert.That(title.text, Is.EqualTo(second.Mushroom.DisplayName));
             Assert.That(quantity.text, Is.EqualTo("1회"));
-            Assert.That(remaining.text, Does.EndWith("0개"));
+            Assert.That(remaining.text, Is.EqualTo("보유 버섯: <b>0개</b>"));
             Assert.That(produce.interactable, Is.False);
             Assert.That(increase.interactable, Is.False);
 
             tabs.GetComponentsInChildren<Button>().Single(button => button.interactable).onClick.Invoke();
             increase.onClick.Invoke();
             decrease.onClick.Invoke();
-            Assert.That(cost.text, Does.EndWith($"{first.MushroomCost}개"));
+            Assert.That(cost.text, Is.EqualTo(first.Mushroom.Icon == null ? $"버섯 {first.MushroomCost}개" : $"{first.MushroomCost}"));
             increase.onClick.Invoke();
             produce.onClick.Invoke();
-            Assert.That(remaining.text, Does.EndWith("0개"));
+            Assert.That(remaining.text, Is.EqualTo("보유 버섯: <b>0개</b>"));
             Assert.That(quantity.text, Is.EqualTo("1회"));
             Assert.That(produce.interactable, Is.False);
+            Assert.That(feedback.text, Does.Contain("제작 완료"));
+            var successColor = feedback.color;
+            yield return new WaitForSecondsRealtime(3f);
+            Assert.That(feedback.text, Is.EqualTo("버섯이 부족합니다."));
+            Assert.That(feedback.color, Is.Not.EqualTo(successColor));
+            Assert.That(feedback.rectTransform.anchoredPosition, Is.EqualTo(feedbackPosition));
         }
 
         [UnityTest]

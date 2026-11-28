@@ -28,6 +28,8 @@ namespace MyFreshMushroom
         private Action confirmationAction;
         private Action hintAction;
         private bool initialized;
+        private float defaultWidth;
+        private RectTransform visibleContent;
 
         public RectTransform Window => window;
         public bool IsOpen => backdrop != null && backdrop.gameObject.activeSelf;
@@ -44,6 +46,7 @@ namespace MyFreshMushroom
             restorationConfirm = confirmAction;
             if (!initialized)
             {
+                defaultWidth = window.rect.width;
                 foreach (var label in GetComponentsInChildren<Text>(true)) font.Apply(label);
                 close.onClick.AddListener(Close);
                 cancel.onClick.AddListener(Close);
@@ -84,6 +87,12 @@ namespace MyFreshMushroom
             SetBodyBottom(confirmationBottomPadding);
         }
 
+        public void ShowSingleAction(string heading, string label, Action action)
+        {
+            ShowConfirmation(heading, label, action);
+            cancel.gameObject.SetActive(false);
+        }
+
         public void SetSecondaryAction(string label, Action action, bool interactable)
         {
             hintAction = action;
@@ -116,9 +125,16 @@ namespace MyFreshMushroom
                 Debug.LogError("This popup has no content assigned in its prefab.", this);
                 return;
             }
-            Show(heading, height);
+            ShowContent(heading, new Vector2(defaultWidth, height), content);
+        }
+
+        public void ShowContent(string heading, Vector2 size, RectTransform panel)
+        {
+            Show(heading, size.y);
+            window.SetSizeWithCurrentAnchors(RectTransform.Axis.Horizontal, size.x);
             scrollArea.gameObject.SetActive(false);
-            content.gameObject.SetActive(true);
+            visibleContent = panel;
+            visibleContent.gameObject.SetActive(true);
         }
 
         private void Show(string heading, float height)
@@ -127,6 +143,7 @@ namespace MyFreshMushroom
             close.gameObject.SetActive(true);
             cancel.gameObject.SetActive(true);
             title.text = heading;
+            window.SetSizeWithCurrentAnchors(RectTransform.Axis.Horizontal, defaultWidth);
             window.SetSizeWithCurrentAnchors(RectTransform.Axis.Vertical, height);
             scrollArea.gameObject.SetActive(true);
             transform.SetAsLastSibling();
@@ -142,6 +159,8 @@ namespace MyFreshMushroom
             hintAction = null;
             footer.gameObject.SetActive(false);
             SetBodyBottom(bodyBottomPadding);
+            if (visibleContent != null) visibleContent.gameObject.SetActive(false);
+            visibleContent = null;
             if (content != null) content.gameObject.SetActive(false);
             if (IsOpen && EventSystem.current != null) EventSystem.current.SetSelectedGameObject(null);
             backdrop.gameObject.SetActive(false);

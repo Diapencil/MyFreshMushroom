@@ -6,6 +6,9 @@ namespace MyFreshMushroom
 {
     public sealed class TitleScreenMenu : MonoBehaviour
     {
+        private const string ResetWarning = "현재까지의 진행 상황이 모두 삭제되며, 처음부터 다시 시작합니다.\n\n"
+            + "삭제된 데이터는 복구할 수 없습니다.";
+
         [SerializeField] private GameObject menu;
         [SerializeField] private Button newGame;
         [SerializeField] private Button continueGame;
@@ -49,7 +52,7 @@ namespace MyFreshMushroom
             lastSelected = newGame;
             menu.SetActive(false);
             popup.ShowConfirmation("새 게임을 시작하시겠습니까?", "새 게임", StartNewGame);
-            popup.SetText(SessionSettingsMenu.ResetWarning);
+            popup.SetText(ResetWarning);
             popup.HideCloseButton();
         }
 

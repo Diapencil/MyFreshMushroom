@@ -22,6 +22,8 @@ namespace MyFreshMushroom
         [SerializeField] private CanvasGroup actions;
         [SerializeField] private GameplayPopup popup;
         [SerializeField] private GameplayPopup productionPopup;
+        [SerializeField] private FacilityBuildPanel buildPanelPrefab;
+        private FacilityBuildPanel buildPanel;
         private bool bound;
         private PopupPage page;
         private FacilityState selectedFacility;
@@ -35,8 +37,6 @@ namespace MyFreshMushroom
         [SerializeField] private Button demolishFacility;
         [SerializeField] private Button flipPlacement;
         [SerializeField] private Button cancelPlacement;
-        private FacilityData firstBuildOption;
-        private FacilityData secondBuildOption;
         private int restorationStage;
         private bool hintRevealed;
 
@@ -48,7 +48,7 @@ namespace MyFreshMushroom
         {
             if (worldInput == null || session == null || exploration == null
                 || forest == null || facilityPanel == null || productionPanel == null
-                || row == null || actions == null || popup == null || productionPopup == null
+                || row == null || actions == null || popup == null || productionPopup == null || buildPanelPrefab == null
                 || build == null || catalogue == null || harvest == null || production == null
                 || restore == null || information == null || moveFacility == null || demolishFacility == null
                 || flipPlacement == null || cancelPlacement == null)
@@ -59,6 +59,11 @@ namespace MyFreshMushroom
             if (!session.Initialize()) return;
             if (!popup.Initialize(font, ClosePopupFromButton, ConfirmRestoration)
                 || !productionPopup.Initialize(font, ClosePopupFromButton, null)) return;
+            if (buildPanel == null)
+            {
+                buildPanel = Instantiate(buildPanelPrefab, popup.Window);
+                buildPanel.Initialize(session, font, BeginBuild);
+            }
             foreach (var label in row.GetComponentsInChildren<Text>(true)) font.Apply(label);
             build.onClick.AddListener(OpenBuild);
             moveFacility.onClick.AddListener(BeginMove);
@@ -152,6 +157,7 @@ namespace MyFreshMushroom
                 forest.Selection.Select(null);
             RefreshActions();
             if (page == PopupPage.Restoration) RefreshPopup();
+            if (page == PopupPage.Build) buildPanel.Refresh();
         }
 
         private void OnCooldownChanged()
@@ -207,29 +213,10 @@ namespace MyFreshMushroom
         private void OpenBuild()
         {
             if (!session.CanManageFacilities) return;
-            firstBuildOption = secondBuildOption = null;
-            foreach (var definition in session.BuildableFacilities)
-            {
-                if (!session.IsFacilityUnlocked(definition)) continue;
-                if (firstBuildOption == null) firstBuildOption = definition;
-                else
-                {
-                    secondBuildOption = definition;
-                    break;
-                }
-            }
-            if (firstBuildOption == null)
-            {
-                page = PopupPage.Build;
-                actions.interactable = false;
-                popup.ShowText("시설 건설", "건설할 수 있는 재배 시설이 없습니다.");
-                return;
-            }
             page = PopupPage.Build;
             actions.interactable = false;
-            popup.ShowConfirmation("시설 건설", firstBuildOption.SupportedMushroom.DisplayName,
-                () => BeginBuild(firstBuildOption));
-            RefreshPopup();
+            popup.ShowContent("시설 건설", buildPanel.PopupSize, (RectTransform)buildPanel.transform);
+            buildPanel.Open();
         }
 
         private void BeginBuild(FacilityData definition)
@@ -324,7 +311,8 @@ namespace MyFreshMushroom
 
         private void RefreshPopup()
         {
-            if (page != PopupPage.None && page != PopupPage.Production) popup.SetText(DescribePage());
+            if (page == PopupPage.Build) buildPanel.Refresh();
+            else if (page != PopupPage.None && page != PopupPage.Production) popup.SetText(DescribePage());
         }
 
         private string DescribePage()
@@ -337,31 +325,9 @@ namespace MyFreshMushroom
                 case PopupPage.Area: return DescribeArea(worldInput.SelectedArea);
                 case PopupPage.Restoration: return DescribeRestoration(worldInput.SelectedArea);
                 case PopupPage.Catalogue: return DescribeCatalogue();
-                case PopupPage.Build: return DescribeBuild();
                 case PopupPage.Demolish: return DescribeDemolition();
                 default: return "";
             }
-        }
-
-        private string DescribeBuild()
-        {
-            if (firstBuildOption == null) return "건설할 수 있는 재배 시설이 없습니다.";
-            popup.SetConfirmationInteractable(session.CanAffordFacility(firstBuildOption));
-            string description = $"필요 버섯 (보유 / 필요)\n\n{DescribeBuildOption(firstBuildOption)}";
-            if (secondBuildOption != null)
-            {
-                popup.SetSecondaryAction(secondBuildOption.SupportedMushroom.DisplayName,
-                    () => BeginBuild(secondBuildOption), session.CanAffordFacility(secondBuildOption));
-                description += $"\n\n{DescribeBuildOption(secondBuildOption)}";
-            }
-            return description;
-        }
-
-        private string DescribeBuildOption(FacilityData definition)
-        {
-            var mushroom = definition.SupportedMushroom;
-            int stock = session.Inventory.State.GetAmounts(mushroom.Id).Mushrooms;
-            return $"{definition.DisplayName}\n{mushroom.DisplayName} {stock} / {definition.ConstructionCost}";
         }
 
         private string DescribeDemolition()

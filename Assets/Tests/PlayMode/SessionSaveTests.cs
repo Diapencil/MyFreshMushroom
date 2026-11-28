@@ -202,8 +202,7 @@ namespace MyFreshMushroom.Tests
             Assert.That(Session.Saves.Flush(), Is.True);
             string id = Session.StartingMushroom.Id;
             Session.Inventory.TryAdd(id, ResourceKind.Mushroom, 21);
-            GameObject.Find("Settings Button").GetComponent<Button>().onClick.Invoke();
-            GameObject.Find("Show Hint").GetComponent<Button>().onClick.Invoke();
+            ReturnToTitleFromSettings();
             Assert.That(JsonUtility.FromJson<SessionSaveData>(File.ReadAllText(SavePath))
                 .inventory.Single(entry => entry.mushroomId == id).mushrooms, Is.EqualTo(21));
             yield return FinishTransitionTo(GameManager.TitleScene);
@@ -212,8 +211,7 @@ namespace MyFreshMushroom.Tests
             yield return FinishTransitionTo(GameManager.MainScene);
             Assert.That(Session.Inventory.State.GetAmounts(id).Mushrooms, Is.EqualTo(21));
 
-            GameObject.Find("Settings Button").GetComponent<Button>().onClick.Invoke();
-            GameObject.Find("Show Hint").GetComponent<Button>().onClick.Invoke();
+            ReturnToTitleFromSettings();
             yield return FinishTransitionTo(GameManager.TitleScene);
             TitleButton("New Game").onClick.Invoke();
             ClickConfirm();
@@ -262,6 +260,15 @@ namespace MyFreshMushroom.Tests
         }
 
         private static void ClickConfirm() => GameObject.Find("Confirm Action").GetComponent<Button>().onClick.Invoke();
+
+        private static void ReturnToTitleFromSettings()
+        {
+            GameObject.Find("Settings Button").GetComponent<Button>().onClick.Invoke();
+            var actions = GameObject.Find("Confirmation Actions").GetComponentsInChildren<Button>();
+            Assert.That(actions, Has.Length.EqualTo(1));
+            Assert.That(actions[0].GetComponentInChildren<Text>().text, Is.EqualTo("타이틀로 돌아가기"));
+            actions[0].onClick.Invoke();
+        }
 
         private static Button TitleButton(string name) => GameObject.Find(name).GetComponent<Button>();
 

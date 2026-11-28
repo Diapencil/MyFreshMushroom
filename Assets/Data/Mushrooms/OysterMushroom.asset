@@ -16,9 +16,9 @@ MonoBehaviour:
   displayName: "\uB290\uD0C0\uB9AC\uBC84\uC12F"
   icon: {fileID: 21300000, guid: ec10f08233dcb3449965daee3e1a5a95, type: 3}
   spawnIcon: {fileID: 21300000, guid: ff92ffd7b7542594ea286ca7aaee8fc6, type: 3}
-  growthDurationSeconds: 9
-  baseHarvestYield: 3
-  wateredHarvestYield: 5
+  growthDurationSeconds: 30
+  baseHarvestYield: 6
+  wateredHarvestYield: 10
   growthStageWeights: {x: 1, y: 1, z: 1}
   growthStageSprites:
   - {fileID: 21300000, guid: 77cfb337ecbbd864c8bb3b215a22f99a, type: 3}

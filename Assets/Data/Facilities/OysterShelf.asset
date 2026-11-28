@@ -14,8 +14,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: MyFreshMushroom.Runtime::MyFreshMushroom.FacilityData
   id: oyster-shelf
   displayName: "\uB290\uD0C0\uB9AC \uC7AC\uBC30 \uC120\uBC18"
+  description: "\uB290\uD0C0\uB9AC\uBC84\uC12F\uC744 \uC7AC\uBC30\uD560 \uC218 \uC788\uB294
+    \uC120\uBC18. \uD1B1\uBC25 \uBE14\uB85D\uC5D0 \uC885\uADE0\uC744 \uC2EC\uC73C\uBA74
+    \uADF8\uACF3\uC5D0\uC11C \uB290\uD0C0\uB9AC\uBC84\uC12F\uC774 \uC790\uB780\uB2E4."
   kind: 0
   footprint: {x: 3, y: 2}
   supportedMushroom: {fileID: 11400000, guid: 530a2652789c4474ba08b84762509a46, type: 2}
   sprite: {fileID: 21300000, guid: d7551bced9a9a374ca7834167b30d583, type: 3}
-  constructionCost: 3
+  constructionCost: 30

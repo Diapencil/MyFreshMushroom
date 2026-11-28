@@ -1,3 +1,4 @@
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
@@ -11,6 +12,9 @@ namespace MyFreshMushroom
         [SerializeField] private GameObject content;
         [SerializeField] private RectTransform recipeList;
         [SerializeField] private Button recipeButtonPrefab;
+        [SerializeField] private Sprite selectedRecipeTabSprite;
+        [SerializeField] private Image recipeBody;
+        [SerializeField] private Sprite joinedRecipeBodySprite;
         [SerializeField] private Text detailsText;
         [SerializeField] private GameObject recipeTotals;
         [SerializeField] private Image mushroomIcon;
@@ -23,7 +27,12 @@ namespace MyFreshMushroom
         [SerializeField] private Button decreaseButton;
         [SerializeField] private Button increaseButton;
         [SerializeField] private Button produceButton;
-        [SerializeField, Min(1)] private float popupHeight = 370;
+        [SerializeField, Min(1)] private float popupHeight = 394;
+        [SerializeField] private Color successColor = new Color32(79, 109, 55, 255);
+        [SerializeField] private Color warningColor = new Color32(153, 81, 50, 255);
+
+        private const float FeedbackHoldSeconds = 2.5f;
+        private const float FeedbackFadeSeconds = 0.25f;
 
         private readonly KoreanUiFont uiFont = new KoreanUiFont();
         private readonly List<Button> recipeButtons = new List<Button>();
@@ -31,6 +40,7 @@ namespace MyFreshMushroom
         private SpawnRecipeData selectedRecipe;
         private int batches = 1;
         private string feedback = "";
+        private Coroutine feedbackTimer;
         private InventoryService inventory;
         private FacilitySelection selection;
         private SpawnProductionService production;
@@ -41,6 +51,7 @@ namespace MyFreshMushroom
         private void OnEnable()
         {
             if (session == null || forest == null || content == null || recipeList == null || recipeButtonPrefab == null
+                || selectedRecipeTabSprite == null || recipeBody == null || joinedRecipeBodySprite == null
                 || detailsText == null || recipeTotals == null || mushroomIcon == null || spawnIcon == null
                 || mushroomCostText == null || spawnOutputText == null || ownedText == null
                 || countText == null || feedbackText == null
@@ -67,6 +78,7 @@ namespace MyFreshMushroom
 
         private void OnDisable()
         {
+            ClearFeedback();
             if (inventory != null) inventory.Changed -= Refresh;
             if (selection != null) selection.Changed -= OnSelectionChanged;
             if (tutorial != null) tutorial.Changed -= Refresh;
@@ -86,9 +98,9 @@ namespace MyFreshMushroom
         private void OnSelectionChanged(FacilityState facility)
         {
             content.SetActive(false);
+            ClearFeedback();
             if (!WorkbenchSelected) return;
             batches = 1;
-            feedback = "";
             RebuildRecipes();
             Refresh();
         }
@@ -127,7 +139,7 @@ namespace MyFreshMushroom
             if (!WorkbenchSelected || !production.IsAvailable(recipe)) return;
             selectedRecipe = recipe;
             batches = 1;
-            feedback = "";
+            ClearFeedback();
             Refresh();
         }
 
@@ -135,7 +147,7 @@ namespace MyFreshMushroom
         {
             if (!WorkbenchSelected || batches <= 1) return;
             batches--;
-            feedback = "";
+            ClearFeedback();
             Refresh();
         }
 
@@ -143,17 +155,36 @@ namespace MyFreshMushroom
         {
             if (!WorkbenchSelected || !CanIncrease()) return;
             batches++;
-            feedback = "";
+            ClearFeedback();
             Refresh();
         }
 
         private void Produce()
         {
             if (!WorkbenchSelected || selectedRecipe == null) return;
-            if (production.TryGetTotals(selectedRecipe, batches, out _, out int output)
-                && production.TryProduce(selectedRecipe, batches))
-                feedback = $"종균 {output}개를 만들었습니다.";
-            else feedback = "보유량과 제작 수량을 확인해 주세요.";
+            ClearFeedback();
+            bool succeeded = production.TryGetTotals(selectedRecipe, batches, out _, out int output)
+                && production.TryProduce(selectedRecipe, batches);
+            feedback = succeeded ? $"제작 완료 · 종균 {output}개를 만들었습니다." : "보유량과 제작 수량을 확인해 주세요.";
+            if (succeeded) feedbackTimer = StartCoroutine(FadeSuccessFeedback());
+            Refresh();
+        }
+
+        private void ClearFeedback()
+        {
+            if (feedbackTimer != null) StopCoroutine(feedbackTimer);
+            feedbackTimer = null;
+            feedback = "";
+            if (feedbackText != null) feedbackText.CrossFadeAlpha(1f, 0f, true);
+        }
+
+        private IEnumerator FadeSuccessFeedback()
+        {
+            yield return new WaitForSecondsRealtime(FeedbackHoldSeconds);
+            feedbackText.CrossFadeAlpha(0f, FeedbackFadeSeconds, true);
+            yield return new WaitForSecondsRealtime(FeedbackFadeSeconds);
+            feedbackTimer = null;
+            ClearFeedback();
             Refresh();
         }
 
@@ -166,8 +197,14 @@ namespace MyFreshMushroom
                 batches = Mathf.Min(batches, Mathf.Max(1, owned / selectedRecipe.MushroomCost));
 
             bool valid = production.TryGetTotals(selectedRecipe, batches, out int cost, out int output);
+            recipeBody.overrideSprite = visibleRecipes.Count > 0 ? joinedRecipeBodySprite : null;
             for (int i = 0; i < recipeButtons.Count; i++)
-                recipeButtons[i].interactable = visibleRecipes[i] != selectedRecipe;
+            {
+                var button = recipeButtons[i];
+                bool isSelected = visibleRecipes[i] == selectedRecipe;
+                button.interactable = !isSelected;
+                button.image.overrideSprite = isSelected ? selectedRecipeTabSprite : null;
+            }
             countText.text = valid ? $"{batches}회" : "";
             decreaseButton.interactable = valid && batches > 1;
             increaseButton.interactable = CanIncrease();
@@ -177,7 +214,7 @@ namespace MyFreshMushroom
             {
                 detailsText.text = "제작 가능한 버섯이 없습니다.";
                 ownedText.text = "";
-                feedbackText.text = feedback;
+                SetFeedback("");
                 return;
             }
             detailsText.text = mushroom.DisplayName;
@@ -185,11 +222,17 @@ namespace MyFreshMushroom
             ApplyIcon(spawnIcon, mushroom.SpawnIcon);
             mushroomCostText.text = mushroom.Icon == null ? $"버섯 {cost}개" : $"{cost}";
             spawnOutputText.text = mushroom.SpawnIcon == null ? $"종균 {output}개" : $"{output}";
-            ownedText.text = $"보유 버섯: {owned}개";
-            feedbackText.text = feedback.Length > 0 ? feedback
-                : !production.CanChooseBatchCount(selectedRecipe, batches) ? "튜토리얼 안내 순서대로 진행해 주세요."
+            ownedText.text = $"보유 버섯: <b>{owned}개</b>";
+            SetFeedback(!production.CanChooseBatchCount(selectedRecipe, batches) ? "튜토리얼 안내 순서대로 진행해 주세요."
                 : owned < cost ? "버섯이 부족합니다."
-                : !produceButton.interactable ? "종균 수량 한도를 초과합니다." : "";
+                : !produceButton.interactable ? "종균 수량 한도를 초과합니다." : "");
+        }
+
+        private void SetFeedback(string warning)
+        {
+            bool showSuccess = feedbackTimer != null;
+            feedbackText.color = showSuccess ? successColor : warningColor;
+            feedbackText.text = showSuccess || string.IsNullOrEmpty(warning) ? feedback : warning;
         }
 
         private bool CanIncrease() => batches < int.MaxValue && production.CanProduce(selectedRecipe, batches + 1);
@@ -197,7 +240,7 @@ namespace MyFreshMushroom
         private static void ApplyIcon(Image image, Sprite sprite)
         {
             image.sprite = sprite;
-            image.enabled = sprite != null;
+            image.gameObject.SetActive(sprite != null);
         }
 
         private void OnDestroy() => uiFont.Dispose();

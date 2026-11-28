@@ -28,6 +28,9 @@ namespace MyFreshMushroom
         public event Action AreaSelectionChanged;
         public bool IsPlacingFacility => placementDefinition != null;
         public event Action PlacementChanged;
+        internal bool CanSelectForestArea => ready && isActiveAndEnabled && forest.isActiveAndEnabled
+            && !IsPlacingFacility && !session.IsSettingsOpen && !session.IsGameplayPaused
+            && !session.Exploration.IsExploring && !forest.IsPresentingRestoration;
 
         private void OnEnable()
         {
@@ -145,7 +148,7 @@ namespace MyFreshMushroom
             placementDefinition = definition;
             movingFacility = facility;
             placementFlipped = facility != null && facility.IsFlipped;
-            if (movingFacility != null) forest.SetGroundTilesVisible(true);
+            forest.SetGroundTilesVisible(true);
             PlacementChanged?.Invoke();
         }
 
@@ -169,10 +172,8 @@ namespace MyFreshMushroom
         {
             if (!IsPlacingFacility) return;
             if (movingFacility != null)
-            {
                 forest.SetFacilityVisible(movingFacility, true);
-                forest.SetGroundTilesVisible(false);
-            }
+            forest.SetGroundTilesVisible(false);
             placementDefinition = null;
             movingFacility = null;
             pointerBeforePickup = null;
@@ -240,6 +241,18 @@ namespace MyFreshMushroom
             AreaSelectionChanged?.Invoke();
         }
 
+        internal void SelectAreaFromPanel(ForestAreaState area)
+        {
+            if (!CanSelectForestArea) return;
+            SelectWorldTarget(null, area);
+        }
+
+        private void SelectWorldTarget(FacilityState facility, ForestAreaState area)
+        {
+            forest.Selection.Select(facility);
+            SelectArea(area);
+        }
+
         public bool TrySelectAtScreenPosition(Vector2 position)
         {
             if (!ready || !isActiveAndEnabled || session.IsSettingsOpen
@@ -265,8 +278,7 @@ namespace MyFreshMushroom
                 var definition = forest.FindAreaAt(worldPosition);
                 if (definition != null) session.ForestAreas.TryGetValue(definition.Id, out selectedArea);
             }
-            forest.Selection.Select(candidate != null ? candidate.State : null);
-            SelectArea(selectedArea);
+            SelectWorldTarget(candidate?.State, selectedArea);
             return true;
         }
 

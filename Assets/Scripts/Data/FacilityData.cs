@@ -9,6 +9,7 @@ namespace MyFreshMushroom
     {
         [SerializeField] private string id;
         [SerializeField] private string displayName;
+        [SerializeField, TextArea(1, 2)] private string description;
         [SerializeField] private FacilityKind kind;
         [SerializeField, Tooltip("점유 칸 수: X는 왼쪽 위, Y는 오른쪽 위 방향")]
         private Vector2Int footprint = new Vector2Int(2, 2);
@@ -18,6 +19,7 @@ namespace MyFreshMushroom
 
         public string Id => id;
         public string DisplayName => displayName;
+        public string Description => description;
         public FacilityKind Kind => kind;
         public Vector2Int Footprint => footprint;
         public MushroomData SupportedMushroom => supportedMushroom;
