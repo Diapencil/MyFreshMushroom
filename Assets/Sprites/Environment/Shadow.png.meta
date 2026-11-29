@@ -1,0 +1,6370 @@
+fileFormatVersion: 2
+guid: 3db49d85bc0395e4e982869f8a273878
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4916871381669694762
+    second: MushroomContactShadow_0
+  - first:
+      213: -7620194710984557366
+    second: MushroomContactShadow_1
+  - first:
+      213: 4266828530075609012
+    second: MushroomContactShadow_2
+  - first:
+      213: 8267489623891269412
+    second: MushroomContactShadow_3
+  - first:
+      213: 8508400362484620500
+    second: MushroomContactShadow_4
+  - first:
+      213: 7549395284052133174
+    second: MushroomContactShadow_5
+  - first:
+      213: 6494440365589483577
+    second: MushroomContactShadow_6
+  - first:
+      213: 1722648620278885183
+    second: MushroomContactShadow_7
+  - first:
+      213: 5336885233091278290
+    second: MushroomContactShadow_8
+  - first:
+      213: -4056403132476051086
+    second: MushroomContactShadow_9
+  - first:
+      213: 6528154916955856475
+    second: MushroomContactShadow_10
+  - first:
+      213: -8455874102333036614
+    second: MushroomContactShadow_11
+  - first:
+      213: 9041059286571870833
+    second: MushroomContactShadow_12
+  - first:
+      213: 2401078988616228977
+    second: MushroomContactShadow_13
+  - first:
+      213: -413613430675270906
+    second: MushroomContactShadow_14
+  - first:
+      213: -10261738861719189
+    second: MushroomContactShadow_15
+  - first:
+      213: 6053674318888249588
+    second: MushroomContactShadow_16
+  - first:
+      213: -2494156707836381312
+    second: MushroomContactShadow_17
+  - first:
+      213: 4157057217462031594
+    second: MushroomContactShadow_18
+  - first:
+      213: 2229589211761193979
+    second: MushroomContactShadow_19
+  - first:
+      213: -5176977032765393886
+    second: MushroomContactShadow_20
+  - first:
+      213: -6120274130108891960
+    second: MushroomContactShadow_21
+  - first:
+      213: -8859963057176006558
+    second: MushroomContactShadow_22
+  - first:
+      213: -7415257074090938807
+    second: MushroomContactShadow_23
+  - first:
+      213: 5590952823615290273
+    second: MushroomContactShadow_24
+  - first:
+      213: -7526065010502822839
+    second: MushroomContactShadow_25
+  - first:
+      213: -6160177450258991948
+    second: MushroomContactShadow_26
+  - first:
+      213: 2545834379888654464
+    second: MushroomContactShadow_27
+  - first:
+      213: -7626648504716180947
+    second: MushroomContactShadow_28
+  - first:
+      213: 6763068283287435934
+    second: MushroomContactShadow_29
+  - first:
+      213: -3896925650639494357
+    second: MushroomContactShadow_30
+  - first:
+      213: 6764385301088946254
+    second: MushroomContactShadow_31
+  - first:
+      213: -1273200359715022086
+    second: MushroomContactShadow_32
+  - first:
+      213: 8705331031496723713
+    second: MushroomContactShadow_33
+  - first:
+      213: 8992134386524593523
+    second: MushroomContactShadow_34
+  - first:
+      213: 3187129694117445746
+    second: MushroomContactShadow_35
+  - first:
+      213: 637591638637868552
+    second: MushroomContactShadow_36
+  - first:
+      213: -2236124534886550892
+    second: MushroomContactShadow_37
+  - first:
+      213: 7295644921413957901
+    second: MushroomContactShadow_38
+  - first:
+      213: 6404621187964838523
+    second: MushroomContactShadow_39
+  - first:
+      213: -4940978751284571905
+    second: MushroomContactShadow_40
+  - first:
+      213: -6551763074597234414
+    second: MushroomContactShadow_41
+  - first:
+      213: 6033743663880910140
+    second: MushroomContactShadow_42
+  - first:
+      213: -5028004827479147150
+    second: MushroomContactShadow_43
+  - first:
+      213: 3305478489313008375
+    second: MushroomContactShadow_44
+  - first:
+      213: 5191739283209208344
+    second: MushroomContactShadow_45
+  - first:
+      213: -4285402797976357135
+    second: MushroomContactShadow_46
+  - first:
+      213: -8846975078203680781
+    second: MushroomContactShadow_47
+  - first:
+      213: 715980300261765264
+    second: MushroomContactShadow_48
+  - first:
+      213: -7322593664366264609
+    second: MushroomContactShadow_49
+  - first:
+      213: 7154533584062413453
+    second: MushroomContactShadow_50
+  - first:
+      213: 951429966450467523
+    second: MushroomContactShadow_51
+  - first:
+      213: -1789426697270211359
+    second: MushroomContactShadow_52
+  - first:
+      213: 6869064957744340623
+    second: MushroomContactShadow_53
+  - first:
+      213: -8962844015210680013
+    second: MushroomContactShadow_54
+  - first:
+      213: 5633919642901796584
+    second: MushroomContactShadow_55
+  - first:
+      213: 5148446958990977555
+    second: MushroomContactShadow_56
+  - first:
+      213: 8418341800240639476
+    second: MushroomContactShadow_57
+  - first:
+      213: -7139270619288035263
+    second: MushroomContactShadow_58
+  - first:
+      213: -987200170860157123
+    second: MushroomContactShadow_59
+  - first:
+      213: -1704031176921022517
+    second: MushroomContactShadow_60
+  - first:
+      213: 8622932991561168805
+    second: MushroomContactShadow_61
+  - first:
+      213: -4071081642934463008
+    second: MushroomContactShadow_62
+  - first:
+      213: -2429010059482959081
+    second: MushroomContactShadow_63
+  - first:
+      213: -7428519163775596113
+    second: MushroomContactShadow_64
+  - first:
+      213: -3962432138209805551
+    second: MushroomContactShadow_65
+  - first:
+      213: 3905120305151329765
+    second: MushroomContactShadow_66
+  - first:
+      213: -5645380728327305939
+    second: MushroomContactShadow_67
+  - first:
+      213: 3206292206325505105
+    second: MushroomContactShadow_68
+  - first:
+      213: -7362692123859446887
+    second: MushroomContactShadow_69
+  - first:
+      213: -5855036746300442482
+    second: MushroomContactShadow_70
+  - first:
+      213: -1671613893955438745
+    second: MushroomContactShadow_71
+  - first:
+      213: 7268272955541494956
+    second: MushroomContactShadow_72
+  - first:
+      213: -4240909667295170896
+    second: MushroomContactShadow_73
+  - first:
+      213: -1470368083750702636
+    second: MushroomContactShadow_74
+  - first:
+      213: 6436473770810348072
+    second: MushroomContactShadow_75
+  - first:
+      213: -6989921251886637638
+    second: MushroomContactShadow_76
+  - first:
+      213: -3911530643075575856
+    second: MushroomContactShadow_77
+  - first:
+      213: 8941209356608856624
+    second: MushroomContactShadow_78
+  - first:
+      213: 1337575048317919463
+    second: MushroomContactShadow_79
+  - first:
+      213: 5156641963067645143
+    second: MushroomContactShadow_80
+  - first:
+      213: -7833421134924652880
+    second: MushroomContactShadow_81
+  - first:
+      213: -6433272690993952261
+    second: MushroomContactShadow_82
+  - first:
+      213: 7038132598976918324
+    second: MushroomContactShadow_83
+  - first:
+      213: -3037158370031687955
+    second: MushroomContactShadow_84
+  - first:
+      213: 4713232808147751280
+    second: MushroomContactShadow_85
+  - first:
+      213: 6829734174287407473
+    second: MushroomContactShadow_86
+  - first:
+      213: -7221828019342387725
+    second: MushroomContactShadow_87
+  - first:
+      213: -3835753539789025641
+    second: MushroomContactShadow_88
+  - first:
+      213: 8162175193780341899
+    second: MushroomContactShadow_89
+  - first:
+      213: -7988543520931098419
+    second: MushroomContactShadow_90
+  - first:
+      213: -7645249948404092682
+    second: MushroomContactShadow_91
+  - first:
+      213: 1270552824018549855
+    second: MushroomContactShadow_92
+  - first:
+      213: -6688534014798494239
+    second: MushroomContactShadow_93
+  - first:
+      213: 778878109112180442
+    second: MushroomContactShadow_94
+  - first:
+      213: 5935407279155239722
+    second: MushroomContactShadow_95
+  - first:
+      213: 4807764998416425766
+    second: MushroomContactShadow_96
+  - first:
+      213: -8929204978474121730
+    second: MushroomContactShadow_97
+  - first:
+      213: 8967257870566781462
+    second: MushroomContactShadow_98
+  - first:
+      213: -630227670578969372
+    second: MushroomContactShadow_99
+  - first:
+      213: 4040890280749838277
+    second: MushroomContactShadow_100
+  - first:
+      213: -663705713719013875
+    second: MushroomContactShadow_101
+  - first:
+      213: 1681093278023229222
+    second: MushroomContactShadow_102
+  - first:
+      213: 6106150999214810139
+    second: MushroomContactShadow_103
+  - first:
+      213: 3709579369821009643
+    second: MushroomContactShadow_104
+  - first:
+      213: 1684321469085957694
+    second: MushroomContactShadow_105
+  - first:
+      213: -6866669135937043509
+    second: MushroomContactShadow_106
+  - first:
+      213: -1128993970296633625
+    second: MushroomContactShadow_107
+  - first:
+      213: -4204163447043505210
+    second: MushroomContactShadow_108
+  - first:
+      213: -6429911256300507124
+    second: MushroomContactShadow_109
+  - first:
+      213: 284948298756101220
+    second: MushroomContactShadow_110
+  - first:
+      213: 6008599025631151263
+    second: MushroomContactShadow_111
+  - first:
+      213: -4691443917376384858
+    second: MushroomContactShadow_112
+  - first:
+      213: 2524101566723093235
+    second: MushroomContactShadow_113
+  - first:
+      213: 2940382215012881621
+    second: MushroomContactShadow_114
+  - first:
+      213: 1405033513763449493
+    second: MushroomContactShadow_115
+  - first:
+      213: -6003826844511222692
+    second: MushroomContactShadow_116
+  - first:
+      213: 7245069085867846906
+    second: MushroomContactShadow_117
+  - first:
+      213: 2370021995950604968
+    second: MushroomContactShadow_118
+  - first:
+      213: 915760275681846636
+    second: MushroomContactShadow_119
+  - first:
+      213: 8130082705607950517
+    second: MushroomContactShadow_120
+  - first:
+      213: 3614811577101993521
+    second: MushroomContactShadow_121
+  - first:
+      213: -2048527645955344379
+    second: MushroomContactShadow_122
+  - first:
+      213: 7444537684302796647
+    second: MushroomContactShadow_123
+  - first:
+      213: 5981947238370733215
+    second: MushroomContactShadow_124
+  - first:
+      213: -2950483454607112273
+    second: MushroomContactShadow_125
+  - first:
+      213: 3371755763029826567
+    second: MushroomContactShadow_126
+  - first:
+      213: 1378765289805235840
+    second: MushroomContactShadow_127
+  - first:
+      213: -2685599516097270946
+    second: MushroomContactShadow_128
+  - first:
+      213: -4574439691792088565
+    second: MushroomContactShadow_129
+  - first:
+      213: 1302815878266307928
+    second: MushroomContactShadow_130
+  - first:
+      213: 3332826697036095380
+    second: MushroomContactShadow_131
+  - first:
+      213: -6697941845507971756
+    second: MushroomContactShadow_132
+  - first:
+      213: 2153602933359128895
+    second: MushroomContactShadow_133
+  - first:
+      213: 7988685724489793061
+    second: MushroomContactShadow_134
+  - first:
+      213: -1173637253232651200
+    second: MushroomContactShadow_135
+  - first:
+      213: -9134250231290698113
+    second: MushroomContactShadow_136
+  - first:
+      213: -4139429402637470316
+    second: MushroomContactShadow_137
+  - first:
+      213: 7085130358314820503
+    second: MushroomContactShadow_138
+  - first:
+      213: -875107420477460580
+    second: MushroomContactShadow_139
+  - first:
+      213: 4177733099125686951
+    second: MushroomContactShadow_140
+  - first:
+      213: -9104419440277052895
+    second: MushroomContactShadow_141
+  - first:
+      213: -8677524328365183074
+    second: MushroomContactShadow_142
+  - first:
+      213: 8467358755495777670
+    second: MushroomContactShadow_143
+  - first:
+      213: 1997050380726449489
+    second: MushroomContactShadow_144
+  - first:
+      213: 7435950416152762155
+    second: MushroomContactShadow_145
+  - first:
+      213: -1581041942614793596
+    second: MushroomContactShadow_146
+  - first:
+      213: 7725569169049538901
+    second: MushroomContactShadow_147
+  - first:
+      213: -3025230855128947179
+    second: MushroomContactShadow_148
+  - first:
+      213: 360369469830179013
+    second: MushroomContactShadow_149
+  - first:
+      213: 1017123963057161430
+    second: MushroomContactShadow_150
+  - first:
+      213: 2404850509370706978
+    second: MushroomContactShadow_151
+  - first:
+      213: -3455883919340704043
+    second: MushroomContactShadow_152
+  - first:
+      213: -1844279718840226810
+    second: MushroomContactShadow_153
+  - first:
+      213: 4729429266406168341
+    second: MushroomContactShadow_154
+  - first:
+      213: -4354932111301672635
+    second: MushroomContactShadow_155
+  - first:
+      213: -704269080174917908
+    second: MushroomContactShadow_156
+  - first:
+      213: -484233128674794577
+    second: MushroomContactShadow_157
+  - first:
+      213: -8643411256138298544
+    second: MushroomContactShadow_158
+  - first:
+      213: 8461444537654648630
+    second: MushroomContactShadow_159
+  - first:
+      213: -8015954247735465931
+    second: MushroomContactShadow_160
+  - first:
+      213: -118210864113714976
+    second: MushroomContactShadow_161
+  - first:
+      213: 9063445673311450435
+    second: MushroomContactShadow_162
+  - first:
+      213: -5083593306618415793
+    second: MushroomContactShadow_163
+  - first:
+      213: -2628201827530905606
+    second: MushroomContactShadow_164
+  - first:
+      213: -3007178484868341779
+    second: MushroomContactShadow_165
+  - first:
+      213: 893895562264819124
+    second: MushroomContactShadow_166
+  - first:
+      213: 2051387467258238217
+    second: MushroomContactShadow_167
+  - first:
+      213: -2283024132265156431
+    second: MushroomContactShadow_168
+  - first:
+      213: 6172503555255169841
+    second: MushroomContactShadow_169
+  - first:
+      213: -8325648994592539345
+    second: MushroomContactShadow_170
+  - first:
+      213: 4445835638056991536
+    second: MushroomContactShadow_171
+  - first:
+      213: 7943184606387681707
+    second: MushroomContactShadow_172
+  - first:
+      213: 5682737501320499124
+    second: MushroomContactShadow_173
+  - first:
+      213: 67923992190049910
+    second: MushroomContactShadow_174
+  - first:
+      213: 1999612044903614263
+    second: MushroomContactShadow_175
+  - first:
+      213: -235369884597445064
+    second: MushroomContactShadow_176
+  - first:
+      213: 5711302764758929872
+    second: MushroomContactShadow_177
+  - first:
+      213: -2354469854810854857
+    second: MushroomContactShadow_178
+  - first:
+      213: 6396298501106169911
+    second: MushroomContactShadow_179
+  - first:
+      213: -7386503793223562297
+    second: MushroomContactShadow_180
+  - first:
+      213: 6120903773204813739
+    second: MushroomContactShadow_181
+  - first:
+      213: -6014486794996832000
+    second: MushroomContactShadow_182
+  - first:
+      213: -4609350107920985358
+    second: MushroomContactShadow_183
+  - first:
+      213: 1466017107779762921
+    second: MushroomContactShadow_184
+  - first:
+      213: 2850612287977713184
+    second: MushroomContactShadow_185
+  - first:
+      213: -8314073956810225192
+    second: MushroomContactShadow_186
+  - first:
+      213: -7634441591758777691
+    second: MushroomContactShadow_187
+  - first:
+      213: -4149204040618763487
+    second: MushroomContactShadow_188
+  - first:
+      213: -3306976462696733881
+    second: MushroomContactShadow_189
+  - first:
+      213: 6307805721369298312
+    second: MushroomContactShadow_190
+  - first:
+      213: 9213178808930460024
+    second: MushroomContactShadow_191
+  - first:
+      213: 3109700550819040901
+    second: MushroomContactShadow_192
+  - first:
+      213: 3892386613642184283
+    second: MushroomContactShadow_193
+  - first:
+      213: -5492167032132657342
+    second: MushroomContactShadow_194
+  - first:
+      213: 1777538324285240612
+    second: MushroomContactShadow_195
+  - first:
+      213: -7353585662150588162
+    second: MushroomContactShadow_196
+  - first:
+      213: 2431741421448976413
+    second: MushroomContactShadow_197
+  - first:
+      213: -8133276335036641159
+    second: MushroomContactShadow_198
+  - first:
+      213: 2397668139005039636
+    second: MushroomContactShadow_199
+  - first:
+      213: -1894683257731952379
+    second: MushroomContactShadow_200
+  - first:
+      213: 5496550884222858975
+    second: MushroomContactShadow_201
+  - first:
+      213: -302666091812291189
+    second: MushroomContactShadow_202
+  - first:
+      213: -5371644997191840968
+    second: MushroomContactShadow_203
+  - first:
+      213: 2081640362321143022
+    second: MushroomContactShadow_204
+  - first:
+      213: -970375187140774425
+    second: MushroomContactShadow_205
+  - first:
+      213: -3572880258440442811
+    second: MushroomContactShadow_206
+  - first:
+      213: -5885042878982564424
+    second: MushroomContactShadow_207
+  - first:
+      213: -1487502655189763216
+    second: MushroomContactShadow_208
+  - first:
+      213: -1655349839581623717
+    second: MushroomContactShadow_209
+  - first:
+      213: -8979434473722349279
+    second: MushroomContactShadow_210
+  - first:
+      213: -2741783689428773727
+    second: MushroomContactShadow_211
+  - first:
+      213: 6056368390216120738
+    second: MushroomContactShadow_212
+  - first:
+      213: 2860136783584554473
+    second: MushroomContactShadow_213
+  - first:
+      213: 521895376378803311
+    second: MushroomContactShadow_214
+  - first:
+      213: 4915040482571045598
+    second: MushroomContactShadow_215
+  - first:
+      213: 2089387838775307712
+    second: MushroomContactShadow_216
+  - first:
+      213: 4060751357297955375
+    second: MushroomContactShadow_217
+  - first:
+      213: -5469759970481016442
+    second: MushroomContactShadow_218
+  - first:
+      213: -1136841085943091129
+    second: MushroomContactShadow_219
+  - first:
+      213: 9063786746544635470
+    second: MushroomContactShadow_220
+  - first:
+      213: 1131299773905662887
+    second: MushroomContactShadow_221
+  - first:
+      213: -4951509781617489574
+    second: MushroomContactShadow_222
+  - first:
+      213: -6194746478201449005
+    second: MushroomContactShadow_223
+  - first:
+      213: 4737097354459172079
+    second: MushroomContactShadow_224
+  - first:
+      213: -8927183966829618818
+    second: MushroomContactShadow_225
+  - first:
+      213: 5446118996104329073
+    second: MushroomContactShadow_226
+  - first:
+      213: 2724361383457218629
+    second: MushroomContactShadow_227
+  - first:
+      213: -5116012632849727057
+    second: MushroomContactShadow_228
+  - first:
+      213: -2603906902359768249
+    second: MushroomContactShadow_229
+  - first:
+      213: 9094540274998240230
+    second: MushroomContactShadow_230
+  - first:
+      213: 5299358536426439847
+    second: MushroomContactShadow_231
+  - first:
+      213: -917963740736889380
+    second: MushroomContactShadow_232
+  - first:
+      213: 596168280058316114
+    second: MushroomContactShadow_233
+  - first:
+      213: -1085996604432809816
+    second: MushroomContactShadow_234
+  - first:
+      213: -8197082093287387318
+    second: MushroomContactShadow_235
+  - first:
+      213: 1575667157165947756
+    second: MushroomContactShadow_236
+  - first:
+      213: -6120985335389861823
+    second: MushroomContactShadow_237
+  - first:
+      213: 1423856709793863378
+    second: MushroomContactShadow_238
+  - first:
+      213: -7286808163999871994
+    second: MushroomContactShadow_239
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: MushroomContactShadow_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 2155
+        height: 724
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2dc4be887c3c3440800000000000000
+      internalID: 4916871381669694762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_1
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 693
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acc747ca841af3690800000000000000
+      internalID: -7620194710984557366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_2
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 624
+        width: 212
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b7a8a401f1d63b30800000000000000
+      internalID: 4266828530075609012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_3
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 699
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 427544882060cb270800000000000000
+      internalID: 8267489623891269412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_4
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 698
+        width: 34
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dc53bcdc09e31670800000000000000
+      internalID: 8508400362484620500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_5
+      rect:
+        serializedVersion: 2
+        x: 1028
+        y: 701
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 635cfee2307d4c860800000000000000
+      internalID: 7549395284052133174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_6
+      rect:
+        serializedVersion: 2
+        x: 1036
+        y: 707
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9305bed7a13e02a50800000000000000
+      internalID: 6494440365589483577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_7
+      rect:
+        serializedVersion: 2
+        x: 1187
+        y: 689
+        width: 76
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3b2a8c0bc318e710800000000000000
+      internalID: 1722648620278885183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_8
+      rect:
+        serializedVersion: 2
+        x: 1263
+        y: 674
+        width: 71
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d5fe6de7dc601a40800000000000000
+      internalID: 5336885233091278290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_9
+      rect:
+        serializedVersion: 2
+        x: 1391
+        y: 649
+        width: 88
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 271bbfeb7d2c4b7c0800000000000000
+      internalID: -4056403132476051086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_10
+      rect:
+        serializedVersion: 2
+        x: 1518
+        y: 659
+        width: 38
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5e9fdf2f4aa89a50800000000000000
+      internalID: 6528154916955856475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_11
+      rect:
+        serializedVersion: 2
+        x: 497
+        y: 673
+        width: 17
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab7a3091e43b6aa80800000000000000
+      internalID: -8455874102333036614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_12
+      rect:
+        serializedVersion: 2
+        x: 601
+        y: 651
+        width: 58
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17aec51058b487d70800000000000000
+      internalID: 9041059286571870833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_13
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 690
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 170ef126e98525120800000000000000
+      internalID: 2401078988616228977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_14
+      rect:
+        serializedVersion: 2
+        x: 676
+        y: 693
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6031546b6cc824af0800000000000000
+      internalID: -413613430675270906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_15
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 694
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b619e5cb00b8bdff0800000000000000
+      internalID: -10261738861719189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_16
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 675
+        width: 57
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f82d3328b8f20450800000000000000
+      internalID: 6053674318888249588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_17
+      rect:
+        serializedVersion: 2
+        x: 979
+        y: 675
+        width: 34
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 087314750b9f26dd0800000000000000
+      internalID: -2494156707836381312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_18
+      rect:
+        serializedVersion: 2
+        x: 1021
+        y: 682
+        width: 8
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae45cc5a385d0b930800000000000000
+      internalID: 4157057217462031594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_19
+      rect:
+        serializedVersion: 2
+        x: 1028
+        y: 675
+        width: 23
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf3b112439711fe10800000000000000
+      internalID: 2229589211761193979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_20
+      rect:
+        serializedVersion: 2
+        x: 1253
+        y: 691
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 224b9a741dea728b0800000000000000
+      internalID: -5176977032765393886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_21
+      rect:
+        serializedVersion: 2
+        x: 1357
+        y: 691
+        width: 28
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ccb8d2fa1b601ba0800000000000000
+      internalID: -6120274130108891960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_22
+      rect:
+        serializedVersion: 2
+        x: 1590
+        y: 666
+        width: 22
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 260b0f5aa861b0580800000000000000
+      internalID: -8859963057176006558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_23
+      rect:
+        serializedVersion: 2
+        x: 2067
+        y: 653
+        width: 40
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94e6b949af6b71990800000000000000
+      internalID: -7415257074090938807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_24
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 681
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ab7e8f88fd079d40800000000000000
+      internalID: 5590952823615290273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_25
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 651
+        width: 25
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9449b7c6fbb0e8790800000000000000
+      internalID: -7526065010502822839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_26
+      rect:
+        serializedVersion: 2
+        x: 1166
+        y: 683
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b4f0fb3f37a28aa0800000000000000
+      internalID: -6160177450258991948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_27
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 673
+        width: 30
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0887d3e41ee945320800000000000000
+      internalID: 2545834379888654464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_28
+      rect:
+        serializedVersion: 2
+        x: 1215
+        y: 675
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d22c0a9b793b82690800000000000000
+      internalID: -7626648504716180947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_29
+      rect:
+        serializedVersion: 2
+        x: 1285
+        y: 666
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9afe0975ce3bdd50800000000000000
+      internalID: 6763068283287435934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_30
+      rect:
+        serializedVersion: 2
+        x: 1357
+        y: 675
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b23668d74c65be9c0800000000000000
+      internalID: -3896925650639494357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_31
+      rect:
+        serializedVersion: 2
+        x: 1615
+        y: 631
+        width: 47
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e48c743979cefdd50800000000000000
+      internalID: 6764385301088946254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_32
+      rect:
+        serializedVersion: 2
+        x: 1663
+        y: 666
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afa594fb40fa45ee0800000000000000
+      internalID: -1273200359715022086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_33
+      rect:
+        serializedVersion: 2
+        x: 1679
+        y: 624
+        width: 82
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10d0c88437c8fc870800000000000000
+      internalID: 8705331031496723713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_34
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 626
+        width: 35
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37d9f59059a7acc70800000000000000
+      internalID: 8992134386524593523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_35
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 659
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27048f61295fa3c20800000000000000
+      internalID: 3187129694117445746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_36
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 626
+        width: 114
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 806f4cc973e29d800800000000000000
+      internalID: 637591638637868552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_37
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 659
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4923d804590b7f0e0800000000000000
+      internalID: -2236124534886550892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_38
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 659
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d09f24ce6665f3560800000000000000
+      internalID: 7295644921413957901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_39
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 659
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b72a59d8909c1e850800000000000000
+      internalID: 6404621187964838523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_40
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 655
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff01eee010e1e6bb0800000000000000
+      internalID: -4940978751284571905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_41
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 635
+        width: 17
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2195c1642367315a0800000000000000
+      internalID: -6551763074597234414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_42
+      rect:
+        serializedVersion: 2
+        x: 1118
+        y: 659
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c35b267e4e92cb350800000000000000
+      internalID: 6033743663880910140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_43
+      rect:
+        serializedVersion: 2
+        x: 1309
+        y: 634
+        width: 56
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27df729bf30f83ab0800000000000000
+      internalID: -5028004827479147150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_44
+      rect:
+        serializedVersion: 2
+        x: 1550
+        y: 624
+        width: 23
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fa52304c2b6fdd20800000000000000
+      internalID: 3305478489313008375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_45
+      rect:
+        serializedVersion: 2
+        x: 1571
+        y: 626
+        width: 33
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 812402efe53cc0840800000000000000
+      internalID: 5191739283209208344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_46
+      rect:
+        serializedVersion: 2
+        x: 1914
+        y: 667
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f6772b3cd03784c0800000000000000
+      internalID: -4285402797976357135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_47
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 625
+        width: 41
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f79fe62a0b393580800000000000000
+      internalID: -8846975078203680781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_48
+      rect:
+        serializedVersion: 2
+        x: 841
+        y: 617
+        width: 25
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 090b7472a4cafe900800000000000000
+      internalID: 715980300261765264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_49
+      rect:
+        serializedVersion: 2
+        x: 1246
+        y: 646
+        width: 8
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fde3ce8ebdbe06a90800000000000000
+      internalID: -7322593664366264609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_50
+      rect:
+        serializedVersion: 2
+        x: 1514
+        y: 657
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8a74ab63620a4360800000000000000
+      internalID: 7154533584062413453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_51
+      rect:
+        serializedVersion: 2
+        x: 1610
+        y: 655
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c221fa7388243d00800000000000000
+      internalID: 951429966450467523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_52
+      rect:
+        serializedVersion: 2
+        x: 1663
+        y: 642
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1eccb9d46edaa27e0800000000000000
+      internalID: -1789426697270211359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_53
+      rect:
+        serializedVersion: 2
+        x: 1760
+        y: 640
+        width: 27
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8e5f696f22d35f50800000000000000
+      internalID: 6869064957744340623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_54
+      rect:
+        serializedVersion: 2
+        x: 1904
+        y: 658
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 331b128fad49d9380800000000000000
+      internalID: -8962844015210680013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_55
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 650
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e6d140c014bf2e40800000000000000
+      internalID: 5633919642901796584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_56
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 608
+        width: 72
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31ae8974b35f27740800000000000000
+      internalID: 5148446958990977555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_57
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 627
+        width: 21
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fd6a29d345f3d470800000000000000
+      internalID: 8418341800240639476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_58
+      rect:
+        serializedVersion: 2
+        x: 949
+        y: 643
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14024fd72373cec90800000000000000
+      internalID: -7139270619288035263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_59
+      rect:
+        serializedVersion: 2
+        x: 989
+        y: 650
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d37ecadcca2cc42f0800000000000000
+      internalID: -987200170860157123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_60
+      rect:
+        serializedVersion: 2
+        x: 997
+        y: 644
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcf7e654ca01a58e0800000000000000
+      internalID: -1704031176921022517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_61
+      rect:
+        serializedVersion: 2
+        x: 1438
+        y: 622
+        width: 29
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a7fffb9edfcaa770800000000000000
+      internalID: 8622932991561168805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_62
+      rect:
+        serializedVersion: 2
+        x: 1470
+        y: 641
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e51745b0dc9087c0800000000000000
+      internalID: -4071081642934463008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_63
+      rect:
+        serializedVersion: 2
+        x: 1504
+        y: 626
+        width: 44
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 713faa8683c6a4ed0800000000000000
+      internalID: -2429010059482959081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_64
+      rect:
+        serializedVersion: 2
+        x: 1786
+        y: 641
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa949f3bd2998e890800000000000000
+      internalID: -7428519163775596113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_65
+      rect:
+        serializedVersion: 2
+        x: 1818
+        y: 645
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11bb963d6fc9209c0800000000000000
+      internalID: -3962432138209805551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_66
+      rect:
+        serializedVersion: 2
+        x: 1834
+        y: 608
+        width: 31
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e5c5b13a36c13630800000000000000
+      internalID: 3905120305151329765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_67
+      rect:
+        serializedVersion: 2
+        x: 2061
+        y: 646
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d25073a532497a1b0800000000000000
+      internalID: -5645380728327305939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_68
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 612
+        width: 36
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15c922426c90f7c20800000000000000
+      internalID: 3206292206325505105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_69
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 642
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9939ac6c58672d990800000000000000
+      internalID: -7362692123859446887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_70
+      rect:
+        serializedVersion: 2
+        x: 1480
+        y: 609
+        width: 27
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8837edb91bbebea0800000000000000
+      internalID: -5855036746300442482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_71
+      rect:
+        serializedVersion: 2
+        x: 2065
+        y: 642
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 767bd21250c3dc8e0800000000000000
+      internalID: -1671613893955438745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_72
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 625
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cac11ad7eb71ed460800000000000000
+      internalID: 7268272955541494956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_73
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 616
+        width: 12
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bee95c70234525c0800000000000000
+      internalID: -4240909667295170896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_74
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 621
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d1b7f6a404389be0800000000000000
+      internalID: -1470368083750702636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_75
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 614
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 822154beac2f25950800000000000000
+      internalID: 6436473770810348072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_76
+      rect:
+        serializedVersion: 2
+        x: 1148
+        y: 628
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abdd755d7afcefe90800000000000000
+      internalID: -6989921251886637638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_77
+      rect:
+        serializedVersion: 2
+        x: 1170
+        y: 632
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dfcc63ba9377b9c0800000000000000
+      internalID: -3911530643075575856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_78
+      rect:
+        serializedVersion: 2
+        x: 1177
+        y: 625
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 032e11b898e851c70800000000000000
+      internalID: 8941209356608856624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_79
+      rect:
+        serializedVersion: 2
+        x: 1191
+        y: 629
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e06a6f6b65009210800000000000000
+      internalID: 1337575048317919463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_80
+      rect:
+        serializedVersion: 2
+        x: 1337
+        y: 620
+        width: 24
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dc158a5b82109740800000000000000
+      internalID: 5156641963067645143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_81
+      rect:
+        serializedVersion: 2
+        x: 1363
+        y: 632
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0be57c42bf81a4390800000000000000
+      internalID: -7833421134924652880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_82
+      rect:
+        serializedVersion: 2
+        x: 1470
+        y: 626
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf9851e829c68b6a0800000000000000
+      internalID: -6433272690993952261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_83
+      rect:
+        serializedVersion: 2
+        x: 1475
+        y: 631
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 433bd142f487ca160800000000000000
+      internalID: 7038132598976918324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_84
+      rect:
+        serializedVersion: 2
+        x: 1567
+        y: 626
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de628a3dd88d9d5d0800000000000000
+      internalID: -3037158370031687955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_85
+      rect:
+        serializedVersion: 2
+        x: 1601
+        y: 626
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0711d596444c86140800000000000000
+      internalID: 4713232808147751280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_86
+      rect:
+        serializedVersion: 2
+        x: 1633
+        y: 628
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1792fb8cb0718ce50800000000000000
+      internalID: 6829734174287407473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_87
+      rect:
+        serializedVersion: 2
+        x: 1762
+        y: 626
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f55226eda9e6cb90800000000000000
+      internalID: -7221828019342387725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_88
+      rect:
+        serializedVersion: 2
+        x: 1784
+        y: 604
+        width: 49
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79e8dee6a7aa4cac0800000000000000
+      internalID: -3835753539789025641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_89
+      rect:
+        serializedVersion: 2
+        x: 1880
+        y: 626
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8c48cbf71fd54170800000000000000
+      internalID: 8162175193780341899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_90
+      rect:
+        serializedVersion: 2
+        x: 1904
+        y: 616
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc0572a2efdf22190800000000000000
+      internalID: -7988543520931098419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_91
+      rect:
+        serializedVersion: 2
+        x: 1921
+        y: 627
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f0fc4e9dad96e590800000000000000
+      internalID: -7645249948404092682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_92
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 612
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5cbeffcf09e1a110800000000000000
+      internalID: 1270552824018549855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_93
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 620
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e581db30cd8d23a0800000000000000
+      internalID: -6688534014798494239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_94
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 606
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ade95f873812fca00800000000000000
+      internalID: 778878109112180442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_95
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 614
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2bd057297dce5250800000000000000
+      internalID: 5935407279155239722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_96
+      rect:
+        serializedVersion: 2
+        x: 1001
+        y: 616
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 623ea2e1bcc98b240800000000000000
+      internalID: 4807764998416425766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_97
+      rect:
+        serializedVersion: 2
+        x: 1092
+        y: 614
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef5866b8167151480800000000000000
+      internalID: -8929204978474121730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_98
+      rect:
+        serializedVersion: 2
+        x: 1391
+        y: 612
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6127570d589127c70800000000000000
+      internalID: 8967257870566781462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_99
+      rect:
+        serializedVersion: 2
+        x: 1542
+        y: 606
+        width: 22
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e4c48fc54bf047f0800000000000000
+      internalID: -630227670578969372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_100
+      rect:
+        serializedVersion: 2
+        x: 1615
+        y: 600
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cf2c600d40241830800000000000000
+      internalID: 4040890280749838277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_101
+      rect:
+        serializedVersion: 2
+        x: 1663
+        y: 619
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0e816a7b2b0ac6f0800000000000000
+      internalID: -663705713719013875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_102
+      rect:
+        serializedVersion: 2
+        x: 1667
+        y: 606
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62f1fd6fd61745710800000000000000
+      internalID: 1681093278023229222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_103
+      rect:
+        serializedVersion: 2
+        x: 1921
+        y: 586
+        width: 49
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1468156bf76db450800000000000000
+      internalID: 6106150999214810139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_104
+      rect:
+        serializedVersion: 2
+        x: 1969
+        y: 611
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be67c4c58c21b7330800000000000000
+      internalID: 3709579369821009643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_105
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 612
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3ebe64c379ef5710800000000000000
+      internalID: 1684321469085957694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_106
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 610
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc385525dc0b4b0a0800000000000000
+      internalID: -6866669135937043509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_107
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 610
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e649e637f10550f0800000000000000
+      internalID: -1128993970296633625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_108
+      rect:
+        serializedVersion: 2
+        x: 1311
+        y: 602
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c34a499e9fc7a5c0800000000000000
+      internalID: -4204163447043505210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_109
+      rect:
+        serializedVersion: 2
+        x: 1609
+        y: 605
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c003cee87cd54c6a0800000000000000
+      internalID: -6429911256300507124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_110
+      rect:
+        serializedVersion: 2
+        x: 1754
+        y: 594
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46495bec7f654f300800000000000000
+      internalID: 284948298756101220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_111
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 594
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f94c0889af4d26350800000000000000
+      internalID: 6008599025631151263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_112
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 594
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a01d1d0d94a4eeb0800000000000000
+      internalID: -4691443917376384858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_113
+      rect:
+        serializedVersion: 2
+        x: 1116
+        y: 575
+        width: 14
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f2798d6009670320800000000000000
+      internalID: 2524101566723093235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_114
+      rect:
+        serializedVersion: 2
+        x: 1132
+        y: 592
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d418b5bb065ec820800000000000000
+      internalID: 2940382215012881621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_115
+      rect:
+        serializedVersion: 2
+        x: 1341
+        y: 594
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59aa36d598eaf7310800000000000000
+      internalID: 1405033513763449493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_116
+      rect:
+        serializedVersion: 2
+        x: 1577
+        y: 602
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5444f76b4f1eaca0800000000000000
+      internalID: -6003826844511222692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_117
+      rect:
+        serializedVersion: 2
+        x: 1633
+        y: 594
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afc215492f7ab8460800000000000000
+      internalID: 7245069085867846906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_118
+      rect:
+        serializedVersion: 2
+        x: 1719
+        y: 578
+        width: 30
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a28f7ac27204e020800000000000000
+      internalID: 2370021995950604968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_119
+      rect:
+        serializedVersion: 2
+        x: 1776
+        y: 594
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c652e6b6e1f65bc00800000000000000
+      internalID: 915760275681846636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_120
+      rect:
+        serializedVersion: 2
+        x: 1953
+        y: 561
+        width: 55
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b00f4e452bd3d070800000000000000
+      internalID: 8130082705607950517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_121
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 588
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 136422f2af36a2230800000000000000
+      internalID: 3614811577101993521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_122
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 588
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 508b346a5fa2293e0800000000000000
+      internalID: -2048527645955344379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_123
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 586
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76790edb49f405760800000000000000
+      internalID: 7444537684302796647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_124
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 580
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9c6730d155240350800000000000000
+      internalID: 5981947238370733215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_125
+      rect:
+        serializedVersion: 2
+        x: 1078
+        y: 576
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa7c97c2ee6cd07d0800000000000000
+      internalID: -2950483454607112273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_126
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 582
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70cd4cc8002eace20800000000000000
+      internalID: 3371755763029826567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_127
+      rect:
+        serializedVersion: 2
+        x: 1213
+        y: 578
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 086ca7fd9bb522310800000000000000
+      internalID: 1378765289805235840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_128
+      rect:
+        serializedVersion: 2
+        x: 1253
+        y: 584
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5baf021875dabad0800000000000000
+      internalID: -2685599516097270946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_129
+      rect:
+        serializedVersion: 2
+        x: 1341
+        y: 578
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b02094436535480c0800000000000000
+      internalID: -4574439691792088565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_130
+      rect:
+        serializedVersion: 2
+        x: 1544
+        y: 588
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8554dcf7328841210800000000000000
+      internalID: 1302815878266307928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_131
+      rect:
+        serializedVersion: 2
+        x: 2059
+        y: 586
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49f56ce0934904e20800000000000000
+      internalID: 3332826697036095380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_132
+      rect:
+        serializedVersion: 2
+        x: 2065
+        y: 546
+        width: 66
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 455e544f0612c03a0800000000000000
+      internalID: -6697941845507971756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_133
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 568
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f313c16257223ed10800000000000000
+      internalID: 2153602933359128895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_134
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 578
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52eb27e27538dde60800000000000000
+      internalID: 7988685724489793061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_135
+      rect:
+        serializedVersion: 2
+        x: 1129
+        y: 568
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04417e9e22766bfe0800000000000000
+      internalID: -1173637253232651200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_136
+      rect:
+        serializedVersion: 2
+        x: 1166
+        y: 580
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f76636a5fcf9c3180800000000000000
+      internalID: -9134250231290698113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_137
+      rect:
+        serializedVersion: 2
+        x: 1317
+        y: 560
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4957cf2d3eacd86c0800000000000000
+      internalID: -4139429402637470316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_138
+      rect:
+        serializedVersion: 2
+        x: 1335
+        y: 578
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 793e0b2b580735260800000000000000
+      internalID: 7085130358314820503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_139
+      rect:
+        serializedVersion: 2
+        x: 1349
+        y: 575
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9fe126007efad3f0800000000000000
+      internalID: -875107420477460580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_140
+      rect:
+        serializedVersion: 2
+        x: 1713
+        y: 580
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a247cb7e1a4af930800000000000000
+      internalID: 4177733099125686951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_141
+      rect:
+        serializedVersion: 2
+        x: 1752
+        y: 562
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1222020a1ca96a180800000000000000
+      internalID: -9104419440277052895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_142
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 562
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9fabfd499d339780800000000000000
+      internalID: -8677524328365183074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_143
+      rect:
+        serializedVersion: 2
+        x: 1349
+        y: 570
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6859e171de9128570800000000000000
+      internalID: 8467358755495777670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_144
+      rect:
+        serializedVersion: 2
+        x: 1349
+        y: 545
+        width: 18
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15532cd8db2f6bb10800000000000000
+      internalID: 1997050380726449489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_145
+      rect:
+        serializedVersion: 2
+        x: 1809
+        y: 562
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b271432918dc13760800000000000000
+      internalID: 7435950416152762155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_146
+      rect:
+        serializedVersion: 2
+        x: 1890
+        y: 568
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 482a37bdab20f0ae0800000000000000
+      internalID: -1581041942614793596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_147
+      rect:
+        serializedVersion: 2
+        x: 1150
+        y: 552
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55158e83a3cb63b60800000000000000
+      internalID: 7725569169049538901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_148
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 552
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 516ec7cc0983406d0800000000000000
+      internalID: -3025230855128947179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_149
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 466
+        width: 14
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c8af1d9f1a400500800000000000000
+      internalID: 360369469830179013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_150
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 465
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d44f8efadc8d1e00800000000000000
+      internalID: 1017123963057161430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_151
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 467
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22c45fcfbcebf5120800000000000000
+      internalID: 2404850509370706978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_152
+      rect:
+        serializedVersion: 2
+        x: 2057
+        y: 452
+        width: 20
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5de66baa2eb3a00d0800000000000000
+      internalID: -3455883919340704043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_153
+      rect:
+        serializedVersion: 2
+        x: 2089
+        y: 363
+        width: 83
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60c221cfd5dc766e0800000000000000
+      internalID: -1844279718840226810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_154
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 417
+        width: 41
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 517d9763cde42a140800000000000000
+      internalID: 4729429266406168341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_155
+      rect:
+        serializedVersion: 2
+        x: 2041
+        y: 449
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5410ce4715c2093c0800000000000000
+      internalID: -4354932111301672635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_156
+      rect:
+        serializedVersion: 2
+        x: 2106
+        y: 404
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce602e1c00fe936f0800000000000000
+      internalID: -704269080174917908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_157
+      rect:
+        serializedVersion: 2
+        x: 2106
+        y: 200
+        width: 66
+        height: 168
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa3ecd8f888a749f0800000000000000
+      internalID: -484233128674794577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_158
+      rect:
+        serializedVersion: 2
+        x: 2114
+        y: 360
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05b834ed14f6c0880800000000000000
+      internalID: -8643411256138298544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_159
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 337
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63f1391f9f61d6570800000000000000
+      internalID: 8461444537654648630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_160
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 266
+        width: 37
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 538a1fff41c91c090800000000000000
+      internalID: -8015954247735465931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_161
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 329
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e8f8eb68d70c5ef0800000000000000
+      internalID: -118210864113714976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_162
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 305
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 345b7c6d1d3d7cd70800000000000000
+      internalID: 9063445673311450435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_163
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 323
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f45b47852d27379b0800000000000000
+      internalID: -5083593306618415793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_164
+      rect:
+        serializedVersion: 2
+        x: 2086
+        y: 301
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af7ecf7dc50c68bd0800000000000000
+      internalID: -2628201827530905606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_165
+      rect:
+        serializedVersion: 2
+        x: 2090
+        y: 274
+        width: 19
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: def9939c91b5446d0800000000000000
+      internalID: -3007178484868341779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_166
+      rect:
+        serializedVersion: 2
+        x: 2069
+        y: 290
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b5b71f1741c76c00800000000000000
+      internalID: 893895562264819124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_167
+      rect:
+        serializedVersion: 2
+        x: 2075
+        y: 291
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9059d92680ef77c10800000000000000
+      internalID: 2051387467258238217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_168
+      rect:
+        serializedVersion: 2
+        x: 2130
+        y: 278
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b0e0bec5a11150e0800000000000000
+      internalID: -2283024132265156431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_169
+      rect:
+        serializedVersion: 2
+        x: 2136
+        y: 283
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 133f1d9b74329a550800000000000000
+      internalID: 6172503555255169841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_170
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 240
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2d39b0c95a557c80800000000000000
+      internalID: -8325648994592539345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_171
+      rect:
+        serializedVersion: 2
+        x: 2051
+        y: 233
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03bb82035f7c2bd30800000000000000
+      internalID: 4445835638056991536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_172
+      rect:
+        serializedVersion: 2
+        x: 2053
+        y: 234
+        width: 26
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba9b611905cdb3e60800000000000000
+      internalID: 7943184606387681707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_173
+      rect:
+        serializedVersion: 2
+        x: 2081
+        y: 240
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bfcff526a32dde40800000000000000
+      internalID: 5682737501320499124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_174
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 232
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67ed632d28051f000800000000000000
+      internalID: 67923992190049910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_175
+      rect:
+        serializedVersion: 2
+        x: 2083
+        y: 222
+        width: 26
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73782197f8c00cb10800000000000000
+      internalID: 1999612044903614263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_176
+      rect:
+        serializedVersion: 2
+        x: 2081
+        y: 214
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83e9eb5465ccbbcf0800000000000000
+      internalID: -235369884597445064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_177
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 111
+        width: 31
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d19922da9f924f40800000000000000
+      internalID: 5711302764758929872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_178
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 45
+        width: 192
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73a22ad342e335fd0800000000000000
+      internalID: -2354469854810854857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_179
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 118
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 738fbc3099734c850800000000000000
+      internalID: 6396298501106169911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_180
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 118
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cb85d87feddd7990800000000000000
+      internalID: -7386503793223562297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_181
+      rect:
+        serializedVersion: 2
+        x: 965
+        y: 123
+        width: 52
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba798324d81d1f450800000000000000
+      internalID: 6120903773204813739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_182
+      rect:
+        serializedVersion: 2
+        x: 1052
+        y: 110
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 009afe54020488ca0800000000000000
+      internalID: -6014486794996832000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_183
+      rect:
+        serializedVersion: 2
+        x: 1398
+        y: 99
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f216fb8f7c4800c0800000000000000
+      internalID: -4609350107920985358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_184
+      rect:
+        serializedVersion: 2
+        x: 1421
+        y: 118
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9eabbdfcac6585410800000000000000
+      internalID: 1466017107779762921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_185
+      rect:
+        serializedVersion: 2
+        x: 1426
+        y: 116
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02e6641d5c86f8720800000000000000
+      internalID: 2850612287977713184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_186
+      rect:
+        serializedVersion: 2
+        x: 1429
+        y: 85
+        width: 18
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d9000049c97e9c80800000000000000
+      internalID: -8314073956810225192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_187
+      rect:
+        serializedVersion: 2
+        x: 1510
+        y: 112
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a210c042d30d0690800000000000000
+      internalID: -7634441591758777691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_188
+      rect:
+        serializedVersion: 2
+        x: 1526
+        y: 106
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12b9d4298e01b66c0800000000000000
+      internalID: -4149204040618763487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_189
+      rect:
+        serializedVersion: 2
+        x: 1719
+        y: 114
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7432264ad624b12d0800000000000000
+      internalID: -3306976462696733881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_190
+      rect:
+        serializedVersion: 2
+        x: 1740
+        y: 71
+        width: 63
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 885c46622e3d98750800000000000000
+      internalID: 6307805721369298312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_191
+      rect:
+        serializedVersion: 2
+        x: 1832
+        y: 79
+        width: 57
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 871e47e2059cbdf70800000000000000
+      internalID: 9213178808930460024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_192
+      rect:
+        serializedVersion: 2
+        x: 1870
+        y: 109
+        width: 76
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58ec761dc20e72b20800000000000000
+      internalID: 3109700550819040901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_193
+      rect:
+        serializedVersion: 2
+        x: 1888
+        y: 95
+        width: 11
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b56c0aa9009840630800000000000000
+      internalID: 3892386613642184283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_194
+      rect:
+        serializedVersion: 2
+        x: 1959
+        y: 110
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24f1f9ade27e7c3b0800000000000000
+      internalID: -5492167032132657342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_195
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 79
+        width: 32
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4253aa920b51ba810800000000000000
+      internalID: 1777538324285240612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_196
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 45
+        width: 100
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef8cb1e1dc0d2f990800000000000000
+      internalID: -7353585662150588162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_197
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 6
+        width: 524
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d18d11b50f74fb120800000000000000
+      internalID: 2431741421448976413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_198
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 99
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 970dc06e34cc02f80800000000000000
+      internalID: -8133276335036641159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_199
+      rect:
+        serializedVersion: 2
+        x: 1205
+        y: 7
+        width: 310
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 414daa2187a364120800000000000000
+      internalID: 2397668139005039636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_200
+      rect:
+        serializedVersion: 2
+        x: 1249
+        y: 99
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 501d1059d9bb4b5e0800000000000000
+      internalID: -1894683257731952379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_201
+      rect:
+        serializedVersion: 2
+        x: 1422
+        y: 114
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd676ff38eba74c40800000000000000
+      internalID: 5496550884222858975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_202
+      rect:
+        serializedVersion: 2
+        x: 1116
+        y: 54
+        width: 43
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8df8f70bc6bccbf0800000000000000
+      internalID: -302666091812291189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_203
+      rect:
+        serializedVersion: 2
+        x: 1156
+        y: 103
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83b40e2d5551475b0800000000000000
+      internalID: -5371644997191840968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_204
+      rect:
+        serializedVersion: 2
+        x: 1528
+        y: 77
+        width: 32
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee4644a61e873ec10800000000000000
+      internalID: 2081640362321143022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_205
+      rect:
+        serializedVersion: 2
+        x: 1540
+        y: 99
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e5fe9798e88882f0800000000000000
+      internalID: -970375187140774425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_206
+      rect:
+        serializedVersion: 2
+        x: 1547
+        y: 100
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54cc6aab5549a6ec0800000000000000
+      internalID: -3572880258440442811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_207
+      rect:
+        serializedVersion: 2
+        x: 1673
+        y: 43
+        width: 72
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b55d4e8ea0245ea0800000000000000
+      internalID: -5885042878982564424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_208
+      rect:
+        serializedVersion: 2
+        x: 1687
+        y: 95
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07bb6fa57345b5be0800000000000000
+      internalID: -1487502655189763216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_209
+      rect:
+        serializedVersion: 2
+        x: 1810
+        y: 78
+        width: 25
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5accb067140709e0800000000000000
+      internalID: -1655349839581623717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_210
+      rect:
+        serializedVersion: 2
+        x: 1896
+        y: 95
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 129f1e5dbe3a26380800000000000000
+      internalID: -8979434473722349279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_211
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 69
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a453a4d24a33f9d0800000000000000
+      internalID: -2741783689428773727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_212
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 93
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a97cbf76fa8c0450800000000000000
+      internalID: 6056368390216120738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_213
+      rect:
+        serializedVersion: 2
+        x: 1581
+        y: 43
+        width: 31
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ede592404f31b720800000000000000
+      internalID: 2860136783584554473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_214
+      rect:
+        serializedVersion: 2
+        x: 1068
+        y: 7
+        width: 132
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f643af664152e3700800000000000000
+      internalID: 521895376378803311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_215
+      rect:
+        serializedVersion: 2
+        x: 1162
+        y: 85
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edacf44274bb53440800000000000000
+      internalID: 4915040482571045598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_216
+      rect:
+        serializedVersion: 2
+        x: 1510
+        y: 78
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cd29385b2ffefc10800000000000000
+      internalID: 2089387838775307712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_217
+      rect:
+        serializedVersion: 2
+        x: 1888
+        y: 79
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f221eec38dfaa5830800000000000000
+      internalID: 4060751357297955375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_218
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 31
+        width: 40
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 681f3d079428714b0800000000000000
+      internalID: -5469759970481016442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_219
+      rect:
+        serializedVersion: 2
+        x: 1199
+        y: 53
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 740fa4a3e012930f0800000000000000
+      internalID: -1136841085943091129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_220
+      rect:
+        serializedVersion: 2
+        x: 1527
+        y: 62
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4ebfa3260a09cd70800000000000000
+      internalID: 9063786746544635470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_221
+      rect:
+        serializedVersion: 2
+        x: 1550
+        y: 62
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a37026862f23bf00800000000000000
+      internalID: 1131299773905662887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_222
+      rect:
+        serializedVersion: 2
+        x: 1559
+        y: 43
+        width: 23
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5941dc7614b84bb0800000000000000
+      internalID: -4951509781617489574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_223
+      rect:
+        serializedVersion: 2
+        x: 1617
+        y: 61
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d5533536e6d70aa0800000000000000
+      internalID: -6194746478201449005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_224
+      rect:
+        serializedVersion: 2
+        x: 1631
+        y: 61
+        width: 19
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fec4bf612fc8db140800000000000000
+      internalID: 4737097354459172079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_225
+      rect:
+        serializedVersion: 2
+        x: 1649
+        y: 58
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e79de8cfa754c1480800000000000000
+      internalID: -8927183966829618818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_226
+      rect:
+        serializedVersion: 2
+        x: 1778
+        y: 64
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1773e474f50849b40800000000000000
+      internalID: 5446118996104329073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_227
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 42
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54062c47e30eec520800000000000000
+      internalID: 2724361383457218629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_228
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 28
+        width: 27
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa1c490cd954009b0800000000000000
+      internalID: -5116012632849727057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_229
+      rect:
+        serializedVersion: 2
+        x: 1193
+        y: 21
+        width: 47
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74388a8e7701ddbd0800000000000000
+      internalID: -2603906902359768249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_230
+      rect:
+        serializedVersion: 2
+        x: 1517
+        y: 45
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e3e0c6f13c463e70800000000000000
+      internalID: 9094540274998240230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_231
+      rect:
+        serializedVersion: 2
+        x: 1532
+        y: 31
+        width: 16
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a4c12df28a1b8940800000000000000
+      internalID: 5299358536426439847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_232
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 33
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdd50b467dcb243f0800000000000000
+      internalID: -917963740736889380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_233
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 29
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2554b3f54e3064800800000000000000
+      internalID: 596168280058316114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_234
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 35
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a0808597d3cde0f0800000000000000
+      internalID: -1085996604432809816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_235
+      rect:
+        serializedVersion: 2
+        x: 1365
+        y: 7
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4fc3e2244d1e3e80800000000000000
+      internalID: -8197082093287387318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_236
+      rect:
+        serializedVersion: 2
+        x: 1713
+        y: 23
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6b30236ee4edd510800000000000000
+      internalID: 1575667157165947756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_237
+      rect:
+        serializedVersion: 2
+        x: 1221
+        y: 7
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14846b09444ed0ba0800000000000000
+      internalID: -6120985335389861823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_238
+      rect:
+        serializedVersion: 2
+        x: 1376
+        y: 8
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d6d156322e82c310800000000000000
+      internalID: 1423856709793863378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomContactShadow_239
+      rect:
+        serializedVersion: 2
+        x: 1193
+        y: 0
+        width: 71
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60c0f5ef49e00ea90800000000000000
+      internalID: -7286808163999871994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      MushroomContactShadow_0: 4916871381669694762
+      MushroomContactShadow_1: -7620194710984557366
+      MushroomContactShadow_10: 6528154916955856475
+      MushroomContactShadow_100: 4040890280749838277
+      MushroomContactShadow_101: -663705713719013875
+      MushroomContactShadow_102: 1681093278023229222
+      MushroomContactShadow_103: 6106150999214810139
+      MushroomContactShadow_104: 3709579369821009643
+      MushroomContactShadow_105: 1684321469085957694
+      MushroomContactShadow_106: -6866669135937043509
+      MushroomContactShadow_107: -1128993970296633625
+      MushroomContactShadow_108: -4204163447043505210
+      MushroomContactShadow_109: -6429911256300507124
+      MushroomContactShadow_11: -8455874102333036614
+      MushroomContactShadow_110: 284948298756101220
+      MushroomContactShadow_111: 6008599025631151263
+      MushroomContactShadow_112: -4691443917376384858
+      MushroomContactShadow_113: 2524101566723093235
+      MushroomContactShadow_114: 2940382215012881621
+      MushroomContactShadow_115: 1405033513763449493
+      MushroomContactShadow_116: -6003826844511222692
+      MushroomContactShadow_117: 7245069085867846906
+      MushroomContactShadow_118: 2370021995950604968
+      MushroomContactShadow_119: 915760275681846636
+      MushroomContactShadow_12: 9041059286571870833
+      MushroomContactShadow_120: 8130082705607950517
+      MushroomContactShadow_121: 3614811577101993521
+      MushroomContactShadow_122: -2048527645955344379
+      MushroomContactShadow_123: 7444537684302796647
+      MushroomContactShadow_124: 5981947238370733215
+      MushroomContactShadow_125: -2950483454607112273
+      MushroomContactShadow_126: 3371755763029826567
+      MushroomContactShadow_127: 1378765289805235840
+      MushroomContactShadow_128: -2685599516097270946
+      MushroomContactShadow_129: -4574439691792088565
+      MushroomContactShadow_13: 2401078988616228977
+      MushroomContactShadow_130: 1302815878266307928
+      MushroomContactShadow_131: 3332826697036095380
+      MushroomContactShadow_132: -6697941845507971756
+      MushroomContactShadow_133: 2153602933359128895
+      MushroomContactShadow_134: 7988685724489793061
+      MushroomContactShadow_135: -1173637253232651200
+      MushroomContactShadow_136: -9134250231290698113
+      MushroomContactShadow_137: -4139429402637470316
+      MushroomContactShadow_138: 7085130358314820503
+      MushroomContactShadow_139: -875107420477460580
+      MushroomContactShadow_14: -413613430675270906
+      MushroomContactShadow_140: 4177733099125686951
+      MushroomContactShadow_141: -9104419440277052895
+      MushroomContactShadow_142: -8677524328365183074
+      MushroomContactShadow_143: 8467358755495777670
+      MushroomContactShadow_144: 1997050380726449489
+      MushroomContactShadow_145: 7435950416152762155
+      MushroomContactShadow_146: -1581041942614793596
+      MushroomContactShadow_147: 7725569169049538901
+      MushroomContactShadow_148: -3025230855128947179
+      MushroomContactShadow_149: 360369469830179013
+      MushroomContactShadow_15: -10261738861719189
+      MushroomContactShadow_150: 1017123963057161430
+      MushroomContactShadow_151: 2404850509370706978
+      MushroomContactShadow_152: -3455883919340704043
+      MushroomContactShadow_153: -1844279718840226810
+      MushroomContactShadow_154: 4729429266406168341
+      MushroomContactShadow_155: -4354932111301672635
+      MushroomContactShadow_156: -704269080174917908
+      MushroomContactShadow_157: -484233128674794577
+      MushroomContactShadow_158: -8643411256138298544
+      MushroomContactShadow_159: 8461444537654648630
+      MushroomContactShadow_16: 6053674318888249588
+      MushroomContactShadow_160: -8015954247735465931
+      MushroomContactShadow_161: -118210864113714976
+      MushroomContactShadow_162: 9063445673311450435
+      MushroomContactShadow_163: -5083593306618415793
+      MushroomContactShadow_164: -2628201827530905606
+      MushroomContactShadow_165: -3007178484868341779
+      MushroomContactShadow_166: 893895562264819124
+      MushroomContactShadow_167: 2051387467258238217
+      MushroomContactShadow_168: -2283024132265156431
+      MushroomContactShadow_169: 6172503555255169841
+      MushroomContactShadow_17: -2494156707836381312
+      MushroomContactShadow_170: -8325648994592539345
+      MushroomContactShadow_171: 4445835638056991536
+      MushroomContactShadow_172: 7943184606387681707
+      MushroomContactShadow_173: 5682737501320499124
+      MushroomContactShadow_174: 67923992190049910
+      MushroomContactShadow_175: 1999612044903614263
+      MushroomContactShadow_176: -235369884597445064
+      MushroomContactShadow_177: 5711302764758929872
+      MushroomContactShadow_178: -2354469854810854857
+      MushroomContactShadow_179: 6396298501106169911
+      MushroomContactShadow_18: 4157057217462031594
+      MushroomContactShadow_180: -7386503793223562297
+      MushroomContactShadow_181: 6120903773204813739
+      MushroomContactShadow_182: -6014486794996832000
+      MushroomContactShadow_183: -4609350107920985358
+      MushroomContactShadow_184: 1466017107779762921
+      MushroomContactShadow_185: 2850612287977713184
+      MushroomContactShadow_186: -8314073956810225192
+      MushroomContactShadow_187: -7634441591758777691
+      MushroomContactShadow_188: -4149204040618763487
+      MushroomContactShadow_189: -3306976462696733881
+      MushroomContactShadow_19: 2229589211761193979
+      MushroomContactShadow_190: 6307805721369298312
+      MushroomContactShadow_191: 9213178808930460024
+      MushroomContactShadow_192: 3109700550819040901
+      MushroomContactShadow_193: 3892386613642184283
+      MushroomContactShadow_194: -5492167032132657342
+      MushroomContactShadow_195: 1777538324285240612
+      MushroomContactShadow_196: -7353585662150588162
+      MushroomContactShadow_197: 2431741421448976413
+      MushroomContactShadow_198: -8133276335036641159
+      MushroomContactShadow_199: 2397668139005039636
+      MushroomContactShadow_2: 4266828530075609012
+      MushroomContactShadow_20: -5176977032765393886
+      MushroomContactShadow_200: -1894683257731952379
+      MushroomContactShadow_201: 5496550884222858975
+      MushroomContactShadow_202: -302666091812291189
+      MushroomContactShadow_203: -5371644997191840968
+      MushroomContactShadow_204: 2081640362321143022
+      MushroomContactShadow_205: -970375187140774425
+      MushroomContactShadow_206: -3572880258440442811
+      MushroomContactShadow_207: -5885042878982564424
+      MushroomContactShadow_208: -1487502655189763216
+      MushroomContactShadow_209: -1655349839581623717
+      MushroomContactShadow_21: -6120274130108891960
+      MushroomContactShadow_210: -8979434473722349279
+      MushroomContactShadow_211: -2741783689428773727
+      MushroomContactShadow_212: 6056368390216120738
+      MushroomContactShadow_213: 2860136783584554473
+      MushroomContactShadow_214: 521895376378803311
+      MushroomContactShadow_215: 4915040482571045598
+      MushroomContactShadow_216: 2089387838775307712
+      MushroomContactShadow_217: 4060751357297955375
+      MushroomContactShadow_218: -5469759970481016442
+      MushroomContactShadow_219: -1136841085943091129
+      MushroomContactShadow_22: -8859963057176006558
+      MushroomContactShadow_220: 9063786746544635470
+      MushroomContactShadow_221: 1131299773905662887
+      MushroomContactShadow_222: -4951509781617489574
+      MushroomContactShadow_223: -6194746478201449005
+      MushroomContactShadow_224: 4737097354459172079
+      MushroomContactShadow_225: -8927183966829618818
+      MushroomContactShadow_226: 5446118996104329073
+      MushroomContactShadow_227: 2724361383457218629
+      MushroomContactShadow_228: -5116012632849727057
+      MushroomContactShadow_229: -2603906902359768249
+      MushroomContactShadow_23: -7415257074090938807
+      MushroomContactShadow_230: 9094540274998240230
+      MushroomContactShadow_231: 5299358536426439847
+      MushroomContactShadow_232: -917963740736889380
+      MushroomContactShadow_233: 596168280058316114
+      MushroomContactShadow_234: -1085996604432809816
+      MushroomContactShadow_235: -8197082093287387318
+      MushroomContactShadow_236: 1575667157165947756
+      MushroomContactShadow_237: -6120985335389861823
+      MushroomContactShadow_238: 1423856709793863378
+      MushroomContactShadow_239: -7286808163999871994
+      MushroomContactShadow_24: 5590952823615290273
+      MushroomContactShadow_25: -7526065010502822839
+      MushroomContactShadow_26: -6160177450258991948
+      MushroomContactShadow_27: 2545834379888654464
+      MushroomContactShadow_28: -7626648504716180947
+      MushroomContactShadow_29: 6763068283287435934
+      MushroomContactShadow_3: 8267489623891269412
+      MushroomContactShadow_30: -3896925650639494357
+      MushroomContactShadow_31: 6764385301088946254
+      MushroomContactShadow_32: -1273200359715022086
+      MushroomContactShadow_33: 8705331031496723713
+      MushroomContactShadow_34: 8992134386524593523
+      MushroomContactShadow_35: 3187129694117445746
+      MushroomContactShadow_36: 637591638637868552
+      MushroomContactShadow_37: -2236124534886550892
+      MushroomContactShadow_38: 7295644921413957901
+      MushroomContactShadow_39: 6404621187964838523
+      MushroomContactShadow_4: 8508400362484620500
+      MushroomContactShadow_40: -4940978751284571905
+      MushroomContactShadow_41: -6551763074597234414
+      MushroomContactShadow_42: 6033743663880910140
+      MushroomContactShadow_43: -5028004827479147150
+      MushroomContactShadow_44: 3305478489313008375
+      MushroomContactShadow_45: 5191739283209208344
+      MushroomContactShadow_46: -4285402797976357135
+      MushroomContactShadow_47: -8846975078203680781
+      MushroomContactShadow_48: 715980300261765264
+      MushroomContactShadow_49: -7322593664366264609
+      MushroomContactShadow_5: 7549395284052133174
+      MushroomContactShadow_50: 7154533584062413453
+      MushroomContactShadow_51: 951429966450467523
+      MushroomContactShadow_52: -1789426697270211359
+      MushroomContactShadow_53: 6869064957744340623
+      MushroomContactShadow_54: -8962844015210680013
+      MushroomContactShadow_55: 5633919642901796584
+      MushroomContactShadow_56: 5148446958990977555
+      MushroomContactShadow_57: 8418341800240639476
+      MushroomContactShadow_58: -7139270619288035263
+      MushroomContactShadow_59: -987200170860157123
+      MushroomContactShadow_6: 6494440365589483577
+      MushroomContactShadow_60: -1704031176921022517
+      MushroomContactShadow_61: 8622932991561168805
+      MushroomContactShadow_62: -4071081642934463008
+      MushroomContactShadow_63: -2429010059482959081
+      MushroomContactShadow_64: -7428519163775596113
+      MushroomContactShadow_65: -3962432138209805551
+      MushroomContactShadow_66: 3905120305151329765
+      MushroomContactShadow_67: -5645380728327305939
+      MushroomContactShadow_68: 3206292206325505105
+      MushroomContactShadow_69: -7362692123859446887
+      MushroomContactShadow_7: 1722648620278885183
+      MushroomContactShadow_70: -5855036746300442482
+      MushroomContactShadow_71: -1671613893955438745
+      MushroomContactShadow_72: 7268272955541494956
+      MushroomContactShadow_73: -4240909667295170896
+      MushroomContactShadow_74: -1470368083750702636
+      MushroomContactShadow_75: 6436473770810348072
+      MushroomContactShadow_76: -6989921251886637638
+      MushroomContactShadow_77: -3911530643075575856
+      MushroomContactShadow_78: 8941209356608856624
+      MushroomContactShadow_79: 1337575048317919463
+      MushroomContactShadow_8: 5336885233091278290
+      MushroomContactShadow_80: 5156641963067645143
+      MushroomContactShadow_81: -7833421134924652880
+      MushroomContactShadow_82: -6433272690993952261
+      MushroomContactShadow_83: 7038132598976918324
+      MushroomContactShadow_84: -3037158370031687955
+      MushroomContactShadow_85: 4713232808147751280
+      MushroomContactShadow_86: 6829734174287407473
+      MushroomContactShadow_87: -7221828019342387725
+      MushroomContactShadow_88: -3835753539789025641
+      MushroomContactShadow_89: 8162175193780341899
+      MushroomContactShadow_9: -4056403132476051086
+      MushroomContactShadow_90: -7988543520931098419
+      MushroomContactShadow_91: -7645249948404092682
+      MushroomContactShadow_92: 1270552824018549855
+      MushroomContactShadow_93: -6688534014798494239
+      MushroomContactShadow_94: 778878109112180442
+      MushroomContactShadow_95: 5935407279155239722
+      MushroomContactShadow_96: 4807764998416425766
+      MushroomContactShadow_97: -8929204978474121730
+      MushroomContactShadow_98: 8967257870566781462
+      MushroomContactShadow_99: -630227670578969372
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

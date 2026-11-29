@@ -18,4 +18,5 @@ MonoBehaviour:
   restorationStages: []
   explorationMapPrefabs:
   - {fileID: 100000, guid: 89ac250767dc4b7d8a629142d6212dc8, type: 3}
+  tutorialExplorationMap: {fileID: 11400000, guid: dad4fd88099ee6e44baf453e85d0265f, type: 3}
   explorationCooldownSeconds: 60

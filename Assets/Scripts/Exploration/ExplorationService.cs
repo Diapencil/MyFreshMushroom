@@ -18,6 +18,7 @@ namespace MyFreshMushroom
         public ForestAreaData FirstArea { get; }
         public ForestAreaState ActiveArea { get; private set; }
         internal string ActiveMapId { get; private set; }
+        internal IEnumerable<string> SpawnedTargetIds => targets.Keys;
         internal IEnumerable<string> CollectedTargetIds => collectedTargets;
         public bool IsExploring => ActiveArea != null;
         public bool IsCollected => progress.FirstExplorationCollected;
@@ -29,6 +30,8 @@ namespace MyFreshMushroom
         public event Action Changed;
         public event Action CooldownChanged;
         public event Action<string, int> Collected;
+        public event Action<string> FirstDiscovered;
+        internal event Action<ExplorationTarget, int> TargetCollected;
         internal event Action JourneyChanged;
         internal event Action TimeAdvanced;
 
@@ -74,7 +77,7 @@ namespace MyFreshMushroom
             {
                 if (target == null || string.IsNullOrWhiteSpace(target.Id) || target.Mushroom == null
                     || !mushrooms.TryGetValue(target.Mushroom.Id, out var mushroom) || mushroom != target.Mushroom
-                    || target.FirstDiscoveryYield <= 0 || target.RepeatExplorationYield <= 0
+                    || target.Yield <= 0
                     || !pending.TryAdd(target.Id, target)) return false;
                 hasFirstMushroom |= target.Mushroom.Id == MushroomId;
             }
@@ -171,15 +174,16 @@ namespace MyFreshMushroom
             try
             {
                 var mushroom = target.Mushroom;
-                bool firstDiscovery = !progress.IsDiscovered(mushroom.Id);
                 bool firstExploration = ActiveArea.Definition == FirstArea && mushroom.Id == MushroomId && !IsCollected;
-                int quantity = firstDiscovery ? target.FirstDiscoveryYield : target.RepeatExplorationYield;
+                int quantity = target.Yield;
                 if (!inventory.TryAddSilently(mushroom.Id, ResourceKind.Mushroom, quantity)) return false;
                 collectedTargets.Add(targetId);
                 if (firstExploration) progress.FirstExplorationCollected = true;
-                progress.TryDiscover(mushroom.Id);
+                bool firstDiscovery = progress.TryDiscover(mushroom.Id);
                 inventory.NotifyChanged();
+                TargetCollected?.Invoke(target, quantity);
                 Collected?.Invoke(mushroom.Id, quantity);
+                if (firstDiscovery) FirstDiscovered?.Invoke(mushroom.Id);
                 Changed?.Invoke();
                 return true;
             }

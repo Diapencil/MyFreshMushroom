@@ -24,18 +24,42 @@ namespace MyFreshMushroom.Tests
 
         [TestCase("Assets/Prefabs/Exploration/SmallForestPathMap.prefab")]
         [TestCase("Assets/Prefabs/Exploration/StumpForestMap.prefab")]
-        public void ExplorationGridUsesTheSameAxisDirections(string prefabPath)
+        public void ExplorationPrefabFramesItsBackgroundWithoutAGrid(string prefabPath)
         {
             var prefab = AssetDatabase.LoadAssetAtPath<GameObject>(prefabPath);
             Assert.That(prefab, Is.Not.Null);
-            var grid = prefab.GetComponentInChildren<Grid>();
-            Assert.That(grid, Is.Not.Null);
-            var forest = new ForestGrid(16, new Vector2(grid.cellSize.x, grid.cellSize.y));
-            Vector3 origin = grid.CellToWorld(Vector3Int.zero);
-            Assert.That((Vector2)(grid.CellToWorld(Vector3Int.right) - origin),
-                Is.EqualTo(forest.GridToWorld(Vector2.right) - forest.GridToWorld(Vector2.zero)));
-            Assert.That((Vector2)(grid.CellToWorld(Vector3Int.up) - origin),
-                Is.EqualTo(forest.GridToWorld(Vector2.up) - forest.GridToWorld(Vector2.zero)));
+            var instance = UnityEngine.Object.Instantiate(prefab);
+            try
+            {
+                var map = instance.GetComponent<ExplorationMap>();
+                Assert.That(map, Is.Not.Null);
+                Assert.That(instance.GetComponentInChildren<Grid>(true), Is.Null);
+
+                var settings = new SerializedObject(map);
+                var background = (SpriteRenderer)settings.FindProperty("background").objectReferenceValue;
+                Assert.That(background, Is.Not.Null);
+                Assert.That(background.transform.parent, Is.EqualTo(instance.transform));
+                Assert.That(map.Collectibles, Is.Not.Empty);
+                foreach (var item in map.Collectibles)
+                {
+                    Assert.That(item.Sprite, Is.Not.Null);
+                    Assert.That(background.sortingLayerID, Is.EqualTo(item.Sprite.sortingLayerID));
+                    Assert.That(background.sortingOrder, Is.LessThan(item.Sprite.sortingOrder));
+                }
+
+                background.sprite = null;
+                Assert.That(map.CameraBounds.center, Is.EqualTo(instance.transform.position));
+                Assert.That((Vector2)map.CameraBounds.size, Is.EqualTo(settings.FindProperty("cameraSize").vector2Value));
+
+                background.sprite = map.Collectibles[0].Sprite.sprite;
+                Assert.That(background.sprite, Is.Not.Null);
+                background.transform.localPosition = new Vector3(2, 3, 0);
+                Assert.That(map.CameraBounds, Is.EqualTo(background.bounds));
+            }
+            finally
+            {
+                UnityEngine.Object.DestroyImmediate(instance);
+            }
         }
 
         [Test]

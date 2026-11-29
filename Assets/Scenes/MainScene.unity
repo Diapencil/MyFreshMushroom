@@ -173,7 +173,6 @@ MonoBehaviour:
   tutorialShelfId: starting-oyster-shelf
   firstExplorationMushroom: {fileID: 11400000, guid: fe429714500746a7bdb3a66f1537d784, type: 2}
   firstExplorationArea: {fileID: 11400000, guid: 1a1c42340b2ff8ef581a322000000000, type: 2}
-  firstExplorationReward: 3
   forestAreas:
   - {fileID: 11400000, guid: 1a1c42340b2ff8ef581a322000000000, type: 2}
   - {fileID: 11400000, guid: 1a1c42340b28c3da76f7b83000000000, type: 2}
@@ -451,8 +450,10 @@ MonoBehaviour:
   eventSystem: {fileID: 546483679}
   enterButton: {fileID: 9001004}
   returnButton: {fileID: 9002004}
-  minimumZoom: 1.2
-  maximumZoom: 5.5
+  rewardCanvas: {fileID: 1000202}
+  rewardFeedbackPrefab: {fileID: 7300003, guid: 5a59933fa3a2c02408a30dc9b1e2139f, type: 3}
+  minimumZoom: 4
+  maximumZoom: 10
   zoomSensitivity: 0.2
 --- !u!114 &9001004 stripped
 MonoBehaviour:
@@ -1155,7 +1156,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: -10001
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: 85fc45aaff1bd0b479cb2e84ab58aa58, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 0cecf1c667104b04fb9f870908b31d27, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0

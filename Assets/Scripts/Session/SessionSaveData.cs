@@ -63,6 +63,7 @@ namespace MyFreshMushroom
                         active = true,
                         areaId = exploration.ActiveArea.Definition.Id,
                         mapId = exploration.ActiveMapId,
+                        spawnedTargetIds = exploration.SpawnedTargetIds.ToArray(),
                         collectedTargetIds = exploration.CollectedTargetIds.ToArray()
                     }
                     : new JourneySaveData()
@@ -150,9 +151,13 @@ namespace MyFreshMushroom
                     || journey.collectedTargetIds == null) return false;
                 var map = area.Definition.FindExplorationMap(journey.mapId);
                 if (map == null) return false;
+                var spawnedIds = new HashSet<string>();
+                foreach (var id in journey.spawnedTargetIds ?? Array.Empty<string>())
+                    if (string.IsNullOrWhiteSpace(id) || !spawnedIds.Add(id) || !map.HasTargetId(id)) return false;
                 var targetIds = new HashSet<string>();
                 foreach (var id in journey.collectedTargetIds)
-                    if (string.IsNullOrWhiteSpace(id) || !targetIds.Add(id) || !map.HasTargetId(id)) return false;
+                    if (string.IsNullOrWhiteSpace(id) || !targetIds.Add(id) || !map.HasTargetId(id)
+                        || spawnedIds.Count > 0 && !spawnedIds.Contains(id)) return false;
             }
             restored = new RestoredSession(balances, progress, layout, areaStates, tutorial, journey.active ? journey : null);
             return true;
@@ -216,6 +221,7 @@ namespace MyFreshMushroom
         public bool active;
         public string areaId = "";
         public string mapId = "";
+        public string[] spawnedTargetIds;
         public string[] collectedTargetIds = Array.Empty<string>();
     }
 

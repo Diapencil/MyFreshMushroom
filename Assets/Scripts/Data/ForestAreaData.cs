@@ -12,6 +12,7 @@ namespace MyFreshMushroom
         [SerializeField] private bool startsOpenForExploration;
         [SerializeField] private RestorationStage[] restorationStages = Array.Empty<RestorationStage>();
         [SerializeField] private GameObject[] explorationMapPrefabs = Array.Empty<GameObject>();
+        [SerializeField] private ExplorationMap tutorialExplorationMap;
         [SerializeField, Min(0)] private float explorationCooldownSeconds = 60;
 
         public string Id => id;
@@ -19,6 +20,7 @@ namespace MyFreshMushroom
         public bool StartsOpenForExploration => startsOpenForExploration;
         public IReadOnlyList<RestorationStage> RestorationStages => restorationStages;
         public IReadOnlyList<GameObject> ExplorationMapPrefabs => explorationMapPrefabs;
+        internal ExplorationMap TutorialExplorationMap => tutorialExplorationMap;
         public float ExplorationCooldownSeconds => explorationCooldownSeconds;
 
         public bool HasExplorationMaps
@@ -41,9 +43,10 @@ namespace MyFreshMushroom
 
         internal ExplorationMap FindExplorationMap(string mapId)
         {
-            if (explorationMapPrefabs == null || string.IsNullOrWhiteSpace(mapId)) return null;
-            ExplorationMap match = null;
-            foreach (var prefab in ExplorationMapPrefabs)
+            if (string.IsNullOrWhiteSpace(mapId)) return null;
+            ExplorationMap match = tutorialExplorationMap != null && tutorialExplorationMap.SaveId == mapId
+                ? tutorialExplorationMap : null;
+            foreach (var prefab in explorationMapPrefabs ?? Array.Empty<GameObject>())
             {
                 if (prefab == null || !prefab.TryGetComponent<ExplorationMap>(out var map) || map.SaveId != mapId) continue;
                 if (match != null) return null;

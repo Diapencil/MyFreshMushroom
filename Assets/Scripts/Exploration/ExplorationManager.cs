@@ -16,17 +16,21 @@ namespace MyFreshMushroom
         [SerializeField] private EventSystem eventSystem;
         [SerializeField] private Button enterButton;
         [SerializeField] private Button returnButton;
+        [SerializeField] private Canvas rewardCanvas;
+        [SerializeField] private ExplorationRewardFeedback rewardFeedbackPrefab;
         [SerializeField, Min(0.1f)] private float minimumZoom = 1.2f;
         [SerializeField, Min(0.1f)] private float maximumZoom = 5.5f;
         [SerializeField, Min(0.01f)] private float zoomSensitivity = 0.2f;
 
         private readonly KoreanUiFont uiFont = new KoreanUiFont();
         private readonly List<RaycastResult> uiHits = new List<RaycastResult>();
+        private readonly List<ExplorationRewardFeedback> rewardFeedback = new List<ExplorationRewardFeedback>();
         private ExplorationService exploration;
         private ExplorationMap activeMap;
         private Vector3 savedPosition;
         private float savedSize;
         private Color savedBackground;
+        private float previousCameraAspect;
         private bool pressed;
         private bool dragged;
         private Vector2 pressPosition;
@@ -36,6 +40,8 @@ namespace MyFreshMushroom
         public Button EnterButton => enterButton;
         public Button ReturnButton => returnButton;
         public string Status { get; private set; } = "";
+        internal bool IsTutorialExplorationPending => session.Tutorial?.Step is TutorialStep.AwaitFirstExploration
+            or TutorialStep.FirstExploration or TutorialStep.FindFirstMushroom;
 
         public ForestAreaState EntryArea
         {
@@ -43,10 +49,16 @@ namespace MyFreshMushroom
             {
                 if (worldInput.SelectedArea != null) return worldInput.SelectedArea;
                 var firstArea = session.Exploration.FirstArea;
-                return firstArea != null && session.Tutorial?.Step == TutorialStep.AwaitFirstExploration
+                return firstArea != null && IsTutorialExplorationPending
                     && session.ForestAreas.TryGetValue(firstArea.Id, out var area) ? area : null;
             }
         }
+
+        internal bool HasEntryMap(ForestAreaState area) => GetTutorialMap(area) != null
+            || area?.Definition.HasExplorationMaps == true;
+
+        private ExplorationMap GetTutorialMap(ForestAreaState area) => area != null && IsTutorialExplorationPending
+            && area.Definition == session.Exploration.FirstArea ? area.Definition.TutorialExplorationMap : null;
 
         private void OnEnable()
         {
@@ -66,7 +78,7 @@ namespace MyFreshMushroom
             enterButton.onClick.AddListener(Enter);
             returnButton.onClick.AddListener(Return);
             exploration.Changed += Refresh;
-            exploration.Collected += OnCollected;
+            exploration.TargetCollected += OnTargetCollected;
             if (session.Tutorial != null) session.Tutorial.Changed += Refresh;
             Refresh();
         }
@@ -85,8 +97,9 @@ namespace MyFreshMushroom
             if (exploration == null || activeMap != null || forest.IsPresentingRestoration) return;
             var area = EntryArea;
             if (!exploration.CanEnter(area)) return;
-            if (!area.Definition.TryChooseExplorationMap(out var prefab)
-                || !prefab.TryGetComponent<ExplorationMap>(out var mapPrefab))
+            var mapPrefab = GetTutorialMap(area);
+            if (mapPrefab == null && (!area.Definition.TryChooseExplorationMap(out var prefab)
+                || !prefab.TryGetComponent(out mapPrefab)))
             {
                 Debug.LogError($"No usable exploration map prefab for {area.Definition.Id}.", this);
                 return;
@@ -99,7 +112,7 @@ namespace MyFreshMushroom
         {
             if (mapPrefab == null) return false;
             activeMap = Instantiate(mapPrefab, forest.transform.position, Quaternion.identity, transform);
-            if (!activeMap.Prepare(exploration.FirstMushroom, session.LegacyFirstExplorationReward))
+            if (!activeMap.Prepare(journey))
             {
                 Debug.LogError($"Invalid exploration map configuration: {mapPrefab.name}.", mapPrefab);
                 RemoveMap();
@@ -124,7 +137,8 @@ namespace MyFreshMushroom
             forest.gameObject.SetActive(false);
             var centre = activeMap.CameraBounds.center;
             worldCamera.transform.position = new Vector3(centre.x, centre.y, savedPosition.z);
-            worldCamera.orthographicSize = FitMapZoom();
+            previousCameraAspect = worldCamera.aspect;
+            worldCamera.orthographicSize = MaximumCameraSize();
             worldCamera.backgroundColor = new Color(0.07f, 0.13f, 0.10f);
             pressed = dragged = false;
             Refresh();
@@ -156,6 +170,7 @@ namespace MyFreshMushroom
 
         private void RemoveMap()
         {
+            ClearRewardFeedback();
             if (activeMap == null) return;
             activeMap.gameObject.SetActive(false);
             Destroy(activeMap.gameObject);
@@ -167,18 +182,41 @@ namespace MyFreshMushroom
             returnButton.interactable = !session.IsGameplayPaused && !exploration.IsExitConfirmationOpen;
             var area = exploration.ActiveArea;
             if (area == null || activeMap == null) return;
-            foreach (var item in activeMap.Collectibles)
-                item.Sprite.enabled = !exploration.IsTargetCollected(item.Id);
+            foreach (var item in activeMap.SpawnedCollectibles)
+                item.SetVisible(!exploration.IsTargetCollected(item.Id));
             const string controls = "드래그: 화면 이동 / 휠: 확대·축소";
             Status = $"{area.Definition.DisplayName}\n{controls}\n"
                 + $"채집 {exploration.CollectedCount}/{exploration.TargetCount}"
                 + (lastReward == null ? "\n보이는 버섯을 누르면 바로 획득합니다." : $"\n{lastReward}");
         }
 
-        private void OnCollected(string mushroomId, int quantity)
+        private void OnTargetCollected(ExplorationTarget target, int quantity)
         {
-            foreach (var mushroom in session.Mushrooms)
-                if (mushroom.Id == mushroomId) lastReward = $"{mushroom.DisplayName} {quantity}개 획득";
+            lastReward = $"{target.Mushroom.DisplayName} {quantity}개 획득";
+            if (activeMap == null || rewardCanvas == null || rewardFeedbackPrefab == null) return;
+
+            foreach (var item in activeMap.SpawnedCollectibles)
+            {
+                if (item.Id != target.Id) continue;
+                rewardFeedback.RemoveAll(feedback => feedback == null);
+                var feedback = Instantiate(rewardFeedbackPrefab, rewardCanvas.transform);
+                feedback.transform.SetAsFirstSibling();
+                feedback.Play(rewardCanvas, worldCamera, item.Sprite.bounds.center, quantity,
+                    target.Mushroom.Icon != null ? target.Mushroom.Icon : item.Sprite.sprite);
+                rewardFeedback.Add(feedback);
+                return;
+            }
+        }
+
+        private void ClearRewardFeedback()
+        {
+            foreach (var feedback in rewardFeedback)
+            {
+                if (feedback == null) continue;
+                feedback.gameObject.SetActive(false);
+                Destroy(feedback.gameObject);
+            }
+            rewardFeedback.Clear();
         }
 
         private bool IsOverUi(Vector2 position)
@@ -193,7 +231,15 @@ namespace MyFreshMushroom
 
         private void Update()
         {
-            if (activeMap == null || !exploration.IsExploring || Mouse.current == null) return;
+            if (activeMap == null || !exploration.IsExploring) return;
+            float aspect = worldCamera.aspect;
+            if (aspect != previousCameraAspect)
+            {
+                previousCameraAspect = aspect;
+                worldCamera.orthographicSize = Mathf.Min(worldCamera.orthographicSize, MaximumCameraSize());
+                ClampCamera();
+            }
+            if (Mouse.current == null) return;
             if (session.IsSettingsOpen || session.IsGameplayPaused || exploration.IsExitConfirmationOpen)
             {
                 pressed = dragged = false;
@@ -207,8 +253,9 @@ namespace MyFreshMushroom
             {
                 Vector3 before = ScreenToWorld(point);
                 // Input System's default uniform scroll range uses one unit per wheel notch.
+                float maximumSize = MaximumCameraSize();
                 worldCamera.orthographicSize = Mathf.Clamp(worldCamera.orthographicSize * Mathf.Exp(-scroll * zoomSensitivity),
-                    minimumZoom, Mathf.Max(maximumZoom, FitMapZoom()));
+                    Mathf.Min(minimumZoom, maximumSize), maximumSize);
                 worldCamera.transform.position += before - ScreenToWorld(point);
                 ClampCamera();
             }
@@ -232,7 +279,7 @@ namespace MyFreshMushroom
             if (!overUi)
             {
                 Vector3 worldPoint = ScreenToWorld(point);
-                foreach (var item in activeMap.Collectibles)
+                foreach (var item in activeMap.SpawnedCollectibles)
                 {
                     var sprite = item.Sprite;
                     if (!sprite.enabled || !sprite.gameObject.activeInHierarchy || exploration.IsTargetCollected(item.Id)) continue;
@@ -258,15 +305,20 @@ namespace MyFreshMushroom
         {
             Vector3 position = worldCamera.transform.position;
             Bounds bounds = activeMap.CameraBounds;
-            position.x = Mathf.Clamp(position.x, bounds.min.x, bounds.max.x);
-            position.y = Mathf.Clamp(position.y, bounds.min.y, bounds.max.y);
+            float halfHeight = worldCamera.orthographicSize;
+            float halfWidth = halfHeight * worldCamera.aspect;
+            float horizontalTravel = Mathf.Max(0f, bounds.extents.x - halfWidth);
+            float verticalTravel = Mathf.Max(0f, bounds.extents.y - halfHeight);
+            position.x = Mathf.Clamp(position.x, bounds.center.x - horizontalTravel, bounds.center.x + horizontalTravel);
+            position.y = Mathf.Clamp(position.y, bounds.center.y - verticalTravel, bounds.center.y + verticalTravel);
             worldCamera.transform.position = position;
         }
 
-        private float FitMapZoom()
+        private float MaximumCameraSize()
         {
             var extents = activeMap.CameraBounds.extents;
-            return Mathf.Max(extents.y + 0.6f, (extents.x + 0.6f) / worldCamera.aspect);
+            float backgroundLimit = Mathf.Min(extents.y, extents.x / worldCamera.aspect);
+            return Mathf.Min(maximumZoom, backgroundLimit);
         }
 
         private void OnDisable()
@@ -274,8 +326,9 @@ namespace MyFreshMushroom
             if (enterButton != null) enterButton.onClick.RemoveListener(Enter);
             if (returnButton != null) returnButton.onClick.RemoveListener(Return);
             if (exploration != null) exploration.Changed -= Refresh;
-            if (exploration != null) exploration.Collected -= OnCollected;
+            if (exploration != null) exploration.TargetCollected -= OnTargetCollected;
             if (session != null && session.Tutorial != null) session.Tutorial.Changed -= Refresh;
+            ClearRewardFeedback();
         }
 
         private void OnDestroy() => uiFont.Dispose();

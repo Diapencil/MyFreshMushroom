@@ -105,6 +105,107 @@ namespace MyFreshMushroom.Tests
         }
 
         [UnityTest]
+        public IEnumerator ExplorationCameraKeepsTheViewportInsideTheBackground()
+        {
+            yield return SceneManager.LoadSceneAsync(GameManager.MainScene, LoadSceneMode.Single);
+            yield return null;
+
+            var session = Object.FindFirstObjectByType<GameManager>();
+            var manager = Object.FindFirstObjectByType<ExplorationManager>();
+            var worldInput = Object.FindFirstObjectByType<WorldInteractionController>();
+            var camera = Camera.main;
+            camera.aspect = 2f;
+            worldInput.SelectAreaFromPanel(session.ForestAreas[session.Exploration.FirstArea.Id]);
+            manager.Enter();
+            Assert.That(session.Exploration.IsExploring, Is.True);
+
+            var map = Object.FindFirstObjectByType<ExplorationMap>();
+            Assert.That(camera.orthographicSize, Is.LessThanOrEqualTo(map.CameraBounds.extents.y));
+            Assert.That(camera.orthographicSize * camera.aspect, Is.LessThanOrEqualTo(map.CameraBounds.extents.x));
+
+            var background = map.transform.Find("Background").GetComponent<SpriteRenderer>();
+            var texture = new Texture2D(16, 8);
+            var sprite = Sprite.Create(texture, new Rect(0, 0, 16, 8), new Vector2(0.5f, 0.5f), 1f);
+            try
+            {
+                background.sprite = sprite;
+                background.transform.localPosition = new Vector3(3, -2, 0);
+                Bounds bounds = background.bounds;
+                float depth = camera.transform.position.z;
+
+                camera.aspect = 10f;
+                camera.transform.position = new Vector3(100, 100, depth);
+                yield return null;
+                Assert.That(camera.orthographicSize, Is.EqualTo(0.8f).Within(0.0001f));
+                Assert.That(camera.transform.position.x, Is.EqualTo(bounds.center.x).Within(0.0001f));
+                Assert.That(camera.transform.position.y + camera.orthographicSize, Is.EqualTo(bounds.max.y).Within(0.0001f));
+
+                camera.aspect = 0.75f;
+                camera.orthographicSize = 99f;
+                camera.transform.position = new Vector3(-100, -100, depth);
+                yield return null;
+                Assert.That(camera.orthographicSize, Is.EqualTo(4f).Within(0.0001f));
+                Assert.That(camera.transform.position.x - camera.orthographicSize * camera.aspect,
+                    Is.EqualTo(bounds.min.x).Within(0.0001f));
+                Assert.That(camera.transform.position.y, Is.EqualTo(bounds.center.y).Within(0.0001f));
+                Assert.That(camera.transform.position.z, Is.EqualTo(depth));
+            }
+            finally
+            {
+                camera.ResetAspect();
+                session.Exploration.RequestLeave();
+                manager.ConfirmReturn();
+                Object.Destroy(sprite);
+                Object.Destroy(texture);
+            }
+        }
+
+        [UnityTest]
+        public IEnumerator ExplorationCollectionShowsAndFadesRewardAtTheMushroom()
+        {
+            yield return SceneManager.LoadSceneAsync(GameManager.MainScene, LoadSceneMode.Single);
+            yield return null;
+
+            var session = Object.FindFirstObjectByType<GameManager>();
+            var manager = Object.FindFirstObjectByType<ExplorationManager>();
+            var worldInput = Object.FindFirstObjectByType<WorldInteractionController>();
+            worldInput.SelectAreaFromPanel(session.ForestAreas[session.Exploration.FirstArea.Id]);
+            manager.Enter();
+            var map = Object.FindFirstObjectByType<ExplorationMap>();
+            Assert.That(map, Is.Not.Null);
+
+            var target = map.Targets.First();
+            var item = map.SpawnedCollectibles.Single(candidate => candidate.Id == target.Id);
+            var screenPosition = Camera.main.WorldToScreenPoint(item.Sprite.bounds.center);
+            Assert.That(session.Exploration.TryCollect(target.Id), Is.True);
+            Assert.That(session.Exploration.TryCollect(target.Id), Is.False);
+            var shown = Object.FindObjectsByType<ExplorationRewardFeedback>(FindObjectsSortMode.None);
+            Assert.That(shown, Has.Length.EqualTo(1));
+            var feedback = shown[0];
+            var sign = feedback.transform.GetChild(0).GetComponent<Text>();
+            var icon = feedback.transform.GetChild(1).GetComponent<Image>();
+            var label = feedback.transform.GetChild(2).GetComponent<Text>();
+            var group = feedback.GetComponent<CanvasGroup>();
+            Assert.That(sign.text, Is.EqualTo("+"));
+            Assert.That(label.text, Is.EqualTo(target.Yield.ToString()));
+            Assert.That(icon.sprite, Is.EqualTo(target.Mushroom.Icon));
+            Assert.That(group.blocksRaycasts, Is.False);
+            Assert.That(group.alpha, Is.EqualTo(1f));
+            Assert.That(RectTransformUtility.ScreenPointToLocalPointInRectangle(
+                (RectTransform)feedback.transform.parent, screenPosition, null, out var start), Is.True);
+            Assert.That((Vector2)feedback.transform.localPosition, Is.EqualTo(start));
+
+            float deadline = Time.realtimeSinceStartup + 2f;
+            while (feedback != null && group.alpha >= 0.98f && Time.realtimeSinceStartup < deadline) yield return null;
+            Assert.That(feedback, Is.Not.Null);
+            Assert.That(group.alpha, Is.LessThan(0.98f));
+            Assert.That(feedback.transform.localPosition.y, Is.GreaterThan(start.y));
+
+            while (feedback != null && Time.realtimeSinceStartup < deadline) yield return null;
+            Assert.That(feedback == null, Is.True);
+        }
+
+        [UnityTest]
         public IEnumerator FacilitiesCanBeBuiltMovedFlippedAndDemolishedThroughTheActionMenu()
         {
             yield return SceneManager.LoadSceneAsync(GameManager.MainScene, LoadSceneMode.Single);

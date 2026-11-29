@@ -4,17 +4,14 @@ namespace MyFreshMushroom
     {
         public string Id { get; }
         public MushroomData Mushroom { get; }
-        public int FirstDiscoveryYield { get; }
-        public int RepeatExplorationYield { get; }
+        public int Yield { get; }
         public string Hint { get; }
 
-        public ExplorationTarget(string id, MushroomData mushroom, int firstDiscoveryYield, int repeatExplorationYield,
-            string hint = null)
+        public ExplorationTarget(string id, MushroomData mushroom, int quantity, string hint = null)
         {
             Id = id;
             Mushroom = mushroom;
-            FirstDiscoveryYield = firstDiscoveryYield;
-            RepeatExplorationYield = repeatExplorationYield;
+            Yield = quantity;
             Hint = hint;
         }
     }

@@ -1,7 +1,7 @@
 using System;
 using System.Collections.Generic;
 using UnityEngine;
-using UnityEngine.Tilemaps;
+using UnityEngine.Serialization;
 
 namespace MyFreshMushroom
 {
@@ -13,100 +13,138 @@ namespace MyFreshMushroom
             [SerializeField] private string id;
             [SerializeField] private MushroomData mushroom;
             [SerializeField] private SpriteRenderer sprite;
-            [SerializeField, Min(1)] private int firstDiscoveryYield = 10;
-            [SerializeField, Min(1)] private int repeatExplorationYield = 1;
+            [SerializeField, FormerlySerializedAs("repeatExplorationYield"), Min(1)] private int yield = 1;
             [SerializeField, TextArea] private string hint;
+            private SpriteRenderer shadowRenderer;
 
             public string Id => id;
             public SpriteRenderer Sprite => sprite;
             internal MushroomData Mushroom => mushroom;
 
-            internal Collectible(string id, MushroomData mushroom, SpriteRenderer sprite, int firstDiscoveryYield)
+            internal ExplorationTarget CreateTarget() =>
+                new ExplorationTarget(id, mushroom, yield, hint);
+
+            internal void BindShadow()
             {
-                this.id = id;
-                this.mushroom = mushroom;
-                this.sprite = sprite;
-                this.firstDiscoveryYield = firstDiscoveryYield;
-                hint = "통나무 주변에 일부 드러난 버섯을 살펴보세요.";
+                shadowRenderer = sprite.transform.Find("Shadow")?.GetComponent<SpriteRenderer>();
             }
 
-            internal ExplorationTarget CreateTarget() =>
-                new ExplorationTarget(id, mushroom, firstDiscoveryYield, repeatExplorationYield, hint);
+            internal void SetVisible(bool visible)
+            {
+                sprite.enabled = visible;
+                if (shadowRenderer != null) shadowRenderer.forceRenderingOff = !visible;
+            }
+        }
+
+        [Serializable]
+        private sealed class SpawnCount
+        {
+            [SerializeField] private MushroomData mushroom;
+            [SerializeField, Min(1)] private int count = 1;
+
+            internal MushroomData Mushroom => mushroom;
+            internal int Count => count;
         }
 
         [SerializeField] private string saveId;
-        [SerializeField] private Tilemap ground;
+        [SerializeField] private SpriteRenderer background;
         [SerializeField] private Vector2 cameraSize = new Vector2(10, 5);
-        [SerializeField] private SpriteRenderer firstDiscoveryTarget;
         [SerializeField] private Collectible[] collectibles = Array.Empty<Collectible>();
-        [SerializeField] private Sprite prototypeGroundSprite;
-        [SerializeField, Min(0)] private int prototypeGridSize;
-
-        private Tile prototypeTile;
+        [SerializeField, Tooltip("Species without a spawn count use every configured position.")]
+        private SpawnCount[] spawnCounts = Array.Empty<SpawnCount>();
+        private readonly List<Collectible> spawnedCollectibles = new List<Collectible>();
         private readonly List<ExplorationTarget> targets = new List<ExplorationTarget>();
 
         public IReadOnlyList<Collectible> Collectibles => collectibles;
+        internal IReadOnlyList<Collectible> SpawnedCollectibles => spawnedCollectibles;
         public IReadOnlyList<ExplorationTarget> Targets => targets;
-        public Bounds CameraBounds => new Bounds(transform.position, cameraSize);
+        public Bounds CameraBounds => background != null && background.sprite != null
+            ? background.bounds : new Bounds(transform.position, cameraSize);
         internal string SaveId => saveId;
 
         internal bool HasTargetId(string targetId)
         {
-            if (collectibles == null || collectibles.Length == 0)
-                return firstDiscoveryTarget != null && targetId == "first-mushroom";
+            if (collectibles == null) return false;
             foreach (var item in collectibles)
                 if (item != null && item.Id == targetId) return true;
             return false;
         }
 
-        internal bool Prepare(MushroomData legacyFirstMushroom, int legacyFirstReward)
+        internal bool Prepare(JourneySaveData journey = null)
         {
-            if (!isActiveAndEnabled || ground == null || ground.layoutGrid == null
-                || !float.IsFinite(cameraSize.x) || !float.IsFinite(cameraSize.y)
-                || cameraSize.x <= 0 || cameraSize.y <= 0)
+            if (!isActiveAndEnabled) return false;
+            var size = CameraBounds.size;
+            if (!float.IsFinite(size.x) || !float.IsFinite(size.y) || size.x <= 0 || size.y <= 0)
                 return false;
 
-            // Preserve maps authored before collectible definitions were introduced.
-            if ((collectibles == null || collectibles.Length == 0) && firstDiscoveryTarget != null)
-                collectibles = new[] { new Collectible("first-mushroom", legacyFirstMushroom, firstDiscoveryTarget, legacyFirstReward) };
             if (collectibles == null || collectibles.Length == 0) return false;
-            targets.Clear();
             var ids = new HashSet<string>();
             var renderers = new HashSet<SpriteRenderer>();
             foreach (var item in collectibles)
             {
                 if (item == null || string.IsNullOrWhiteSpace(item.Id) || !ids.Add(item.Id) || item.Mushroom == null
-                    || item.Sprite == null || item.Sprite.sprite == null || !item.Sprite.enabled
+                    || item.Sprite == null || item.Sprite.sprite == null
                     || !item.Sprite.gameObject.activeInHierarchy
                     || item.Sprite.transform == transform || !item.Sprite.transform.IsChildOf(transform)
                     || !renderers.Add(item.Sprite)) return false;
-                targets.Add(item.CreateTarget());
             }
 
-            if (ground.GetUsedTilesCount() > 0) return true;
-            if (prototypeGroundSprite == null || prototypeGridSize <= 0) return false;
-
-            prototypeTile = ScriptableObject.CreateInstance<Tile>();
-            prototypeTile.sprite = prototypeGroundSprite;
-            prototypeTile.colliderType = Tile.ColliderType.None;
-            prototypeTile.flags = TileFlags.None;
-            var last = new Vector3Int(prototypeGridSize - 1, prototypeGridSize - 1, 0);
-            var centre = (ground.GetCellCenterWorld(Vector3Int.zero) + ground.GetCellCenterWorld(last)) * 0.5f;
-            ground.transform.position += transform.position - centre;
-            for (int x = 0; x < prototypeGridSize; x++)
-            for (int y = 0; y < prototypeGridSize; y++)
+            HashSet<string> spawnedIds;
+            if (journey != null)
             {
-                var cell = new Vector3Int(x, y, 0);
-                ground.SetTile(cell, prototypeTile);
-                ground.SetColor(cell, (x + y) % 2 == 0
-                    ? new Color(0.24f, 0.38f, 0.25f) : new Color(0.27f, 0.42f, 0.28f));
+                // Saves without a spawn list came from maps where every position was populated.
+                var savedIds = journey.spawnedTargetIds;
+                spawnedIds = savedIds == null || savedIds.Length == 0 ? ids : new HashSet<string>(savedIds);
+                if (!spawnedIds.IsSubsetOf(ids)) return false;
+            }
+            else if (!TryChooseSpawnPositions(out spawnedIds)) return false;
+
+            spawnedCollectibles.Clear();
+            targets.Clear();
+            foreach (var item in collectibles)
+            {
+                item.BindShadow();
+                bool spawned = spawnedIds.Contains(item.Id);
+                item.SetVisible(spawned);
+                if (!spawned) continue;
+                spawnedCollectibles.Add(item);
+                targets.Add(item.CreateTarget());
             }
             return true;
         }
 
-        private void OnDestroy()
+        private bool TryChooseSpawnPositions(out HashSet<string> spawnedIds)
         {
-            if (prototypeTile != null) Destroy(prototypeTile);
+            spawnedIds = new HashSet<string>();
+            var limits = new Dictionary<MushroomData, int>();
+            foreach (var entry in spawnCounts ?? Array.Empty<SpawnCount>())
+                if (entry == null || entry.Mushroom == null || entry.Count <= 0
+                    || !limits.TryAdd(entry.Mushroom, entry.Count)) return false;
+
+            var candidates = new Dictionary<MushroomData, List<Collectible>>();
+            foreach (var item in collectibles)
+            {
+                if (!candidates.TryGetValue(item.Mushroom, out var positions))
+                {
+                    positions = new List<Collectible>();
+                    candidates.Add(item.Mushroom, positions);
+                }
+                positions.Add(item);
+            }
+
+            foreach (var pair in candidates)
+            {
+                var positions = pair.Value;
+                int count = limits.TryGetValue(pair.Key, out int limit) ? Mathf.Min(limit, positions.Count) : positions.Count;
+                for (int index = 0; index < count; index++)
+                {
+                    int chosen = count == positions.Count ? index : UnityEngine.Random.Range(index, positions.Count);
+                    var item = positions[chosen];
+                    positions[chosen] = positions[index];
+                    spawnedIds.Add(item.Id);
+                }
+            }
+            return true;
         }
     }
 }

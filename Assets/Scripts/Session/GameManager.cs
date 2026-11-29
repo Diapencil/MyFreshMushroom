@@ -25,8 +25,6 @@ namespace MyFreshMushroom
         [SerializeField] private string tutorialShelfId = "starting-oyster-shelf";
         [SerializeField] private MushroomData firstExplorationMushroom;
         [SerializeField] private ForestAreaData firstExplorationArea;
-        // Used only when loading an old map without explicit collectible settings.
-        [SerializeField, HideInInspector, Min(1)] private int firstExplorationReward = 3;
         [SerializeField] private ForestAreaData[] forestAreas = System.Array.Empty<ForestAreaData>();
         [SerializeField] private MushroomData[] additionalMushrooms = System.Array.Empty<MushroomData>();
         [SerializeField] private FacilityData[] buildableFacilities = System.Array.Empty<FacilityData>();
@@ -58,7 +56,6 @@ namespace MyFreshMushroom
         public bool CanManageFacilities => IsInitialized && !Saves.IsResetting && !IsSettingsOpen
             && !IsGameplayPaused && !Exploration.IsExploring && !forest.IsPresentingRestoration
             && (Tutorial == null || Tutorial.Step == TutorialStep.Completed);
-        internal int LegacyFirstExplorationReward => firstExplorationReward;
 
         private void Awake()
         {
@@ -92,7 +89,7 @@ namespace MyFreshMushroom
             var spawnRecipes = spawnRecipeDatabase.Recipes;
 
             if (forest == null || startingMushroom == null || firstExplorationMushroom == null
-                || string.IsNullOrWhiteSpace(firstExplorationMushroom.Id) || firstExplorationReward <= 0
+                || string.IsNullOrWhiteSpace(firstExplorationMushroom.Id)
                 || firstExplorationMushroom.Id == startingMushroom.Id || string.IsNullOrWhiteSpace(startingMushroom.Id)
                 || string.IsNullOrWhiteSpace(startingMushroom.DisplayName)
                 || startingMushroomCount < 0 || startingSpawnCount < 0)

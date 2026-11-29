@@ -186,7 +186,7 @@ namespace MyFreshMushroom
             bool facilitySelected = !placing && !exploring && selectedFacility != null;
             bool areaSelected = !placing && !exploring && !facilitySelected && area != null;
             bool defaultMenu = !placing && !exploring && !facilitySelected && !areaSelected;
-            bool firstExploration = defaultMenu && session.Tutorial?.Step == TutorialStep.AwaitFirstExploration;
+            bool firstExploration = defaultMenu && exploration.IsTutorialExplorationPending;
 
             build.gameObject.SetActive(defaultMenu);
             build.interactable = session.CanManageFacilities;
@@ -201,7 +201,7 @@ namespace MyFreshMushroom
             exploration.EnterButton.gameObject.SetActive(firstExploration || areaSelected && area.IsExplorationUnlocked);
             var entryArea = exploration.EntryArea;
             exploration.EnterButton.interactable = session.Exploration.CanEnter(entryArea)
-                && entryArea.Definition.HasExplorationMaps;
+                && exploration.HasEntryMap(entryArea);
             var enterLabel = exploration.EnterButton.GetComponentInChildren<Text>(true);
             if (enterLabel != null)
                 enterLabel.text = entryArea != null && entryArea.RemainingCooldownSeconds > 0

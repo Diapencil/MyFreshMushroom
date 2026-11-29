@@ -1,4 +1,5 @@
 using System.Collections;
+using System.Collections.Generic;
 using System.IO;
 using System.Linq;
 using NUnit.Framework;
@@ -40,6 +41,113 @@ namespace MyFreshMushroom.Tests
             GameManager.TutorialEnabledOverride = null;
             if (Directory.Exists(directory)) Directory.Delete(directory, true);
         }
+
+#if UNITY_EDITOR
+        [Test]
+        public void ExplorationUsesTheSameYieldAndSignalsFirstDiscoveryOncePerSpecies()
+        {
+            var areaData = UnityEditor.AssetDatabase.LoadAssetAtPath<ForestAreaData>(
+                "Assets/Data/ForestArea/SmallForestPath.asset");
+            var shiitake = UnityEditor.AssetDatabase.LoadAssetAtPath<MushroomData>(
+                "Assets/Data/Mushrooms/ShiitakeMushroom.asset");
+            var oyster = UnityEditor.AssetDatabase.LoadAssetAtPath<MushroomData>(
+                "Assets/Data/Mushrooms/OysterMushroom.asset");
+            var area = new ForestAreaState(areaData);
+            var inventory = new InventoryService(new[] { shiitake.Id, oyster.Id });
+            var progress = new ProgressState();
+            var exploration = new ExplorationService(inventory, progress, areaData, shiitake.Id,
+                new[] { shiitake, oyster }, new Dictionary<string, ForestAreaState> { [areaData.Id] = area });
+            var discoveries = new List<string>();
+            exploration.FirstDiscovered += discoveries.Add;
+
+            Assert.That(exploration.TryEnter(area, new[]
+            {
+                new ExplorationTarget("first-shiitake", shiitake, 3),
+                new ExplorationTarget("second-shiitake", shiitake, 3),
+                new ExplorationTarget("oyster", oyster, 2)
+            }), Is.True);
+
+            Assert.That(inventory.TryAdd(shiitake.Id, ResourceKind.Mushroom, int.MaxValue), Is.True);
+            Assert.That(exploration.TryCollect("first-shiitake"), Is.False);
+            Assert.That(discoveries, Is.Empty);
+            Assert.That(progress.IsDiscovered(shiitake.Id), Is.False);
+            Assert.That(inventory.TrySpend(shiitake.Id, ResourceKind.Mushroom, int.MaxValue), Is.True);
+
+            Assert.That(exploration.TryCollect("first-shiitake"), Is.True);
+            Assert.That(inventory.State.GetAmounts(shiitake.Id).Mushrooms, Is.EqualTo(3));
+            Assert.That(exploration.TryCollect("second-shiitake"), Is.True);
+            Assert.That(inventory.State.GetAmounts(shiitake.Id).Mushrooms, Is.EqualTo(6));
+            Assert.That(exploration.TryCollect("oyster"), Is.True);
+            CollectionAssert.AreEqual(new[] { shiitake.Id, oyster.Id }, discoveries);
+        }
+
+        [Test]
+        public void ExplorationSpawnsPerSpeciesAndRestoresSavedPositions()
+        {
+            var prefabPath = UnityEditor.AssetDatabase.GUIDToAssetPath("2238ec3afbf0449dbe24d5505ce33aca");
+            var prefab = UnityEditor.AssetDatabase.LoadAssetAtPath<GameObject>(prefabPath);
+            var map = Object.Instantiate(prefab).GetComponent<ExplorationMap>();
+            try
+            {
+                var settings = new UnityEditor.SerializedObject(map);
+                var candidates = settings.FindProperty("collectibles");
+                var otherMushroom = UnityEditor.AssetDatabase.LoadAssetAtPath<MushroomData>(
+                    "Assets/Data/Mushrooms/ShiitakeMushroom.asset");
+                var otherSprite = Object.Instantiate(map.Collectibles[0].Sprite.gameObject, map.transform)
+                    .GetComponent<SpriteRenderer>();
+                candidates.arraySize = 3;
+                var otherCandidate = candidates.GetArrayElementAtIndex(2);
+                otherCandidate.FindPropertyRelative("id").stringValue = "test-shiitake";
+                otherCandidate.FindPropertyRelative("mushroom").objectReferenceValue = otherMushroom;
+                otherCandidate.FindPropertyRelative("sprite").objectReferenceValue = otherSprite;
+                otherCandidate.FindPropertyRelative("yield").intValue = 1;
+                var counts = settings.FindProperty("spawnCounts");
+                counts.GetArrayElementAtIndex(0).FindPropertyRelative("count").intValue = 1;
+                settings.ApplyModifiedPropertiesWithoutUndo();
+                var shadows = map.Collectibles.ToDictionary(candidate => candidate.Id, candidate =>
+                {
+                    var shadow = new GameObject("Shadow", typeof(SpriteRenderer));
+                    shadow.transform.SetParent(candidate.Sprite.transform, false);
+                    var renderer = shadow.GetComponent<SpriteRenderer>();
+                    renderer.sprite = candidate.Sprite.sprite;
+                    return renderer;
+                });
+
+                Assert.That(map.Prepare(), Is.True);
+                var selected = map.Targets.Select(target => target.Id).ToArray();
+                Assert.That(selected, Has.Length.EqualTo(2));
+                Assert.That(selected, Does.Contain("test-shiitake"));
+                var hidden = map.Collectibles.Single(candidate => !selected.Contains(candidate.Id));
+                Assert.That(hidden.Sprite.enabled, Is.False);
+                Assert.That(shadows[hidden.Id].forceRenderingOff, Is.True);
+                var visible = map.SpawnedCollectibles[0];
+                Assert.That(shadows[visible.Id].forceRenderingOff, Is.False);
+                visible.SetVisible(false);
+                Assert.That(visible.Sprite.enabled, Is.False);
+                Assert.That(shadows[visible.Id].forceRenderingOff, Is.True);
+
+                settings.Update();
+                counts.GetArrayElementAtIndex(0).FindPropertyRelative("count").intValue = 2;
+                settings.ApplyModifiedPropertiesWithoutUndo();
+                var saved = JsonUtility.FromJson<JourneySaveData>(JsonUtility.ToJson(
+                    new JourneySaveData { spawnedTargetIds = selected }));
+                Assert.That(map.Prepare(saved), Is.True);
+                CollectionAssert.AreEqual(selected, map.Targets.Select(target => target.Id));
+                Assert.That(hidden.Sprite.enabled, Is.False);
+                Assert.That(shadows[hidden.Id].forceRenderingOff, Is.True);
+                Assert.That(shadows[visible.Id].forceRenderingOff, Is.False);
+
+                Assert.That(map.Prepare(new JourneySaveData()), Is.True);
+                Assert.That(map.Targets, Has.Count.EqualTo(3));
+                Assert.That(hidden.Sprite.enabled, Is.True);
+                Assert.That(shadows[hidden.Id].forceRenderingOff, Is.False);
+            }
+            finally
+            {
+                Object.DestroyImmediate(map.gameObject);
+            }
+        }
+#endif
 
         [UnityTest]
         public IEnumerator CheckpointBatchesChangesAndAFailedWritePreservesTheLastSave()
@@ -114,6 +222,9 @@ namespace MyFreshMushroom.Tests
             Assert.That(Session.Exploration.TryCollect(target.Id), Is.True);
             int firstReward = Session.Inventory.State.GetAmounts(target.Mushroom.Id).Mushrooms;
             Assert.That(Session.Saves.Flush(), Is.True);
+            var savedJourney = JsonUtility.FromJson<SessionSaveData>(File.ReadAllText(SavePath)).journey;
+            CollectionAssert.AreEquivalent(Object.FindFirstObjectByType<ExplorationMap>().Targets.Select(entry => entry.Id),
+                savedJourney.spawnedTargetIds);
             yield return Reload();
             Assert.That(Session.Tutorial.Step, Is.EqualTo(TutorialStep.Completed));
             Assert.That(Session.Progress.FirstExplorationCollected, Is.True);
@@ -121,6 +232,49 @@ namespace MyFreshMushroom.Tests
             Session.Tutorial.ContinueMessage();
             Assert.That(Session.Exploration.TryCollect(target.Id), Is.False);
             Assert.That(Session.Inventory.State.GetAmounts(target.Mushroom.Id).Mushrooms, Is.EqualTo(firstReward));
+        }
+
+        [UnityTest]
+        public IEnumerator TutorialExplorationUsesDedicatedMapForRetryAndResume()
+        {
+            GameManager.TutorialEnabledOverride = true;
+            yield return Reload();
+            Session.Progress.CurrentTutorialStep = TutorialStep.AwaitFirstExploration;
+            Session.Tutorial.ContinueMessage();
+
+            var manager = Object.FindFirstObjectByType<ExplorationManager>();
+            var area = Session.ForestAreas[Session.Exploration.FirstArea.Id];
+            manager.Enter();
+            Assert.That(Session.Exploration.ActiveMapId, Is.EqualTo("first-forest"));
+            Session.Tutorial.ContinueMessage();
+            Assert.That(Session.Tutorial.Step, Is.EqualTo(TutorialStep.FindFirstMushroom));
+
+            Assert.That(Session.Exploration.RequestLeave(), Is.True);
+            manager.ConfirmReturn();
+            Session.Exploration.Tick(area.Definition.ExplorationCooldownSeconds);
+            Assert.That(manager.EntryArea, Is.SameAs(area));
+            Assert.That(manager.EnterButton.interactable, Is.True);
+            manager.Enter();
+            Assert.That(Session.Exploration.ActiveMapId, Is.EqualTo("first-forest"));
+            Assert.That(Session.Saves.Flush(), Is.True);
+            yield return Reload();
+
+            Assert.That(Session.Exploration.ActiveMapId, Is.EqualTo("first-forest"));
+            Assert.That(Session.Tutorial.Step, Is.EqualTo(TutorialStep.FindFirstMushroom));
+            var target = Object.FindFirstObjectByType<ExplorationMap>().Targets.Single(item =>
+                item.Mushroom.Id == Session.Exploration.MushroomId);
+            Assert.That(Session.Exploration.TryCollect(target.Id), Is.True);
+            Assert.That(Session.Tutorial.Step, Is.EqualTo(TutorialStep.Completed));
+            Session.Tutorial.ContinueMessage();
+
+            manager = Object.FindFirstObjectByType<ExplorationManager>();
+            area = Session.ForestAreas[Session.Exploration.FirstArea.Id];
+            Assert.That(Session.Exploration.RequestLeave(), Is.True);
+            manager.ConfirmReturn();
+            Session.Exploration.Tick(area.Definition.ExplorationCooldownSeconds);
+            Object.FindFirstObjectByType<WorldInteractionController>().SelectAreaFromPanel(area);
+            manager.Enter();
+            Assert.That(Session.Exploration.ActiveMapId, Is.EqualTo("small-forest-path"));
         }
 
         [UnityTest]
@@ -150,7 +304,7 @@ namespace MyFreshMushroom.Tests
             Assert.That(Session.Restoration.TryRestore(area, 0), Is.True);
             var firstArea = Session.ForestAreas[Session.Exploration.FirstArea.Id];
             var map = firstArea.Definition.ExplorationMapPrefabs[0].GetComponent<ExplorationMap>();
-            var target = new ExplorationTarget("test-target", Session.Exploration.FirstMushroom, 1, 1, "");
+            var target = new ExplorationTarget("test-target", Session.Exploration.FirstMushroom, 1, "");
             Assert.That(Session.Exploration.TryEnter(firstArea, new[] { target }, map.SaveId), Is.True);
             Session.Exploration.Leave();
             Session.Exploration.Tick(10);
